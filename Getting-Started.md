@@ -1,4 +1,3 @@
-## Getting Started ##
 This section provides an overview of the **mwm-ml-gen** functionalities. For in-depth explanations please choose your topic from the sidebar on the right.
 
 ### Contents ###
