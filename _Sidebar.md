@@ -1,0 +1,8 @@
+**Introduction**
+
+* [Home](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki)
+
+**How to Use**
+
+* [Getting Started](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Getting-Started)
+* [Data Preparation](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Data-Preparation)
