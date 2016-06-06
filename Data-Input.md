@@ -41,13 +41,19 @@ This section will describe in depth how to fill the required fields of the main 
 
  - **Trial Timeout:** Specifies the time that the animal has in order to find the platform. Must be provided in seconds.
 
- - **Centre [X,Y]:** Specifies the location of the centre of the arena given in Cartesian coordinate system. Usually it is located at [0,0].
+ - **Centre [X,Y]:** Specifies the location of the centre of the arena. This information can be obtained from the Ethovision 'background' arena picture.
 
  - **Arena Radius:** Specifies the radius of the arena. Must be provided in cm.
 
- - **Platform [X,Y]:** Specifies the location of the platform inside the arena given in Cartesian coordinate system. The centre of the arena is taken as the point of reference.
+ - **Platform [X,Y]:** Specifies the location of the platform inside the arena. This information can be obtained from the Ethovision 'background' arena picture.
 
  - **Platform Radius:** Specifies the radius of the platform. Must be provided in cm.
+
+ - **FlipX & FlipY** In case the platform appears in the wrong position, ticking one of these two checkboxes or both will position the platform to the correct quadrant.
+
+ - **View Arena (Button)** Vizualizes the arena. 
+
+*Important note: after defining the Experiment Properties always vizualize the arena to make sure that your settings are correct.*
 
  <a name='settings_3'/>
  ![data_input_3](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/gui_3.jpg)
@@ -57,9 +63,9 @@ This section will describe in depth how to fill the required fields of the main 
 
 The [Paths & Files Format](#panel_1), [Experiment Settings](#panel_2) and [Experiment Properties](#panel_3) can be saved and loaded to and from a MAT file.
 
- - Save Button: opens a dialog box for saving the above properties to a MAT file.
+ - **Save Button:** opens a dialog box for saving the above properties to a MAT file.
 
- - Load Button: opens a dialog box for loading the above properties from a MAT file.
+ - **Load Button:** opens a dialog box for loading the above properties from a MAT file.
 
  <a name='settings_4'/>
  ![data_input_4](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/gui_4.jpg)
