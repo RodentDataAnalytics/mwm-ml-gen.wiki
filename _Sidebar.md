@@ -7,4 +7,4 @@
 * [Getting Started](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Getting-Started)
 * [Data Preparation](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Data-Preparation)
 * [Data Input](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Data-Input)
-* [Segmentation](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Segmentation-Process)
+* [Segmentation](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Segmentation)
