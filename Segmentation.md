@@ -22,7 +22,7 @@ The segmentation process works as follows: each trajectory is divided into *N* s
 - **Segment Configuration Object path** This textfield shows the full path of the *segmentation\_configs\_#id* object created from the segmentation process. This will be the default object for the rest of the program. If the user wants to use another segmentation object then he needs to specify its path here.
 
 <a name='note_id'/>
-*Note: the generated id has the following format DATE (yyyy-mm-dd) & TIME (hh-mm), for example segmentation\_configs\_2016-07-13-17-45 from the object created on 13/July/2016 at 17:45*
+*Note: the generated id has the following format DATE (yyyy-mm-dd) & TIME (hh-mm), for example segmentation\_configs\_2016-07-13-17-45 means the object created on 13/July/2016 at 17:45*
  
  <a name='segmentation_pic'/>
  ![segmentation](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/gui_5.jpg)
