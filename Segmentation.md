@@ -13,7 +13,7 @@ The segmentation process works as follows: each trajectory is divided into *N* s
 <a name='seg_2'/>
 ### The Segmentation Panel ###
 
- - **Segmentation Length:** Specifies the length *d* of the segments (small variations may apply due to the the discrete nature and spacing of available data points.
+ - **Segmentation Length:** Specifies the length *d* of the segments (small variations may apply due to the the discrete nature and spacing of available data points).
 
  - **Segment Overlap:** Specifies the percentage of overlap (*h*) between the segments. *h* needs to be positive and less of equal to 1.
  
