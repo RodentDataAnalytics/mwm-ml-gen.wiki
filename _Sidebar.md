@@ -11,3 +11,4 @@
 * [Labelling](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Labelling)
 * [Classification](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Classification)
 * [Results](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Results)
+* [The Browse Trajectories GUI](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Browse-Trajectories-GUI)
