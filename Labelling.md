@@ -6,7 +6,7 @@ The Labelling process requires a segmentation object created by the [Segmentatio
 
 <a name='label_1'/>
 ### Labelling Overview ###
-As described in the [publication](http://www.nature.com/articles/srep14562), the segmentation process generates a large number of segments to be classified, labelling all of them manually becomes intractable. For this reason, in order to classify the all the segments, a semi-supervised clustering algorithm is used which requires only a small number of manually labelled segments.
+As described in the [publication](http://www.nature.com/articles/srep14562), the segmentation process generates a large number of segments to be classified, labelling all of them manually becomes intractable. For this reason, in order to classify all the segments, a semi-supervised clustering algorithm is used which requires only a small number of manually labelled segments.
 
 The manual labelling is achieved by using a [Browse Trajectories GUI](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Browse-Trajectories-GUI) which provides a clear visualization of both the trajectories and the segments.
 
