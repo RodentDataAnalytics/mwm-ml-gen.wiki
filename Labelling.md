@@ -1,4 +1,4 @@
-The Labelling process requires a segmentation object created by the [Segmentation process](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Segmentation) and most of this process takes place in the secondary graphical user interface activated by the button [Browse Trajectories](#browse_button). 
+The Labelling process requires a segmentation object created by the [Segmentation process](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Segmentation) and most of this process takes place in the secondary graphical user interface ([Browse Trajectories GUI](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Browse-Trajectories-GUI)) activated by the button Browse Trajectories. 
 
 ### Contents ###
 1. [Labelling Overview](#label_1)
@@ -12,7 +12,7 @@ The manual labelling is achieved by using a [Browse Trajectories GUI](https://gi
 
 <a name='label_2'/>
 ### The Classification Panel ###
-<a name=browse_button'>
+
 - **Browse Trajectories (Button):** Opens the [Browse Trajectories GUI](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Browse-Trajectories-GUI) for labelling the segments.
 <a name=lab_data_path'>
 - **Labelling Data Path** Specifies the path of the Labelling data CSV file created by using the [Browse Trajectories GUI](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Browse-Trajectories-GUI). The path needs to be provided manually by the user and it is a requirement in order to run the Num of Clusters functionality (see below) as well as the [Classification process](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Classification).
