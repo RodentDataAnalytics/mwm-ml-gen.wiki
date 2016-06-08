@@ -53,6 +53,9 @@ This section will describe in depth how to fill the required fields of the main 
 
  - **View Arena (Button)** Vizualizes the arena. 
 
+ <a name='settings_extra'/>
+ ![data_input_extra](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/gui_9.jpg)
+
 *Important note: after defining the Experiment Properties always vizualize the arena to make sure that your settings are correct.*
 
  <a name='settings_3'/>
