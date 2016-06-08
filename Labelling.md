@@ -15,7 +15,7 @@ The manual labelling is achieved by using a [Browse Trajectories GUI](https://gi
 
 - **Browse Trajectories (Button):** Opens the [Browse Trajectories GUI](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Browse-Trajectories-GUI) for labelling the segments.
 
-<a name=lab_data_path'>
+<a name='lab_data_path'>
 - **Labelling Data Path** Specifies the path of the labelling data CSV file created by using the [Browse Trajectories GUI](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Browse-Trajectories-GUI). The path needs to be provided manually by the user and it is a requirement in order to run the Num of Clusters functionality (see below) as well as the [Classification process](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Classification).
 
 <a name='num_clusters_button'>
