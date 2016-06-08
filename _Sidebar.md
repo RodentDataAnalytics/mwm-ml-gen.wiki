@@ -8,3 +8,6 @@
 * [Data Preparation](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Data-Preparation)
 * [Data Input](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Data-Input)
 * [Segmentation](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Segmentation)
+* [Labelling](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Labelling)
+* [Classification](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Classification)
+* [Results](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Results)
