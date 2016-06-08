@@ -15,6 +15,7 @@ As described in the [Labelling process](https://github.com/RodentDataAnalytics/m
  
 - **Classify (Button):** Runs the Classification proccess. In order to run this process a [Segmentation Configurations object](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Segmentation) and a labelling data CSV file needs to be provided (by default the program uses the ones specified in the [Segmentation Configurations Object Path](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Segmentation#seg_obj_path) and in the [Labelling Data Path](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Labelling#lab_data_path)). During this process, the program classifies all the segments and computes some common classification metrics (error, percentage of classified and unclassified segments, etc). When the process is finished the classification results and metrics are stored inside an object called *[classification\_configs\_#id](#note_id_class)* which is stored inside the specified [Output Folder](#https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Data-Input#panel_1).
 
+<a name='class_path'/>
 - **Classification Configuration Object Path** This textfield shows the full path of the *classification\_configs\_#id* object created from the classification process. This will be the default object for the rest of the program. If the user wants to use another classification object then he needs to specify its path here.
 
 <a name='note_id_class'/>
