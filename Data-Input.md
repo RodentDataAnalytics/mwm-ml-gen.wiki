@@ -41,11 +41,11 @@ This section will describe in depth how to fill the required fields of the main 
 
  - **Trial Timeout:** Specifies the time that the animal has in order to find the platform. Must be provided in seconds.
 
- - **Centre [X,Y]:** Specifies the location of the centre of the arena. This information can be obtained from the Ethovision 'background' arena picture.
+ - **Centre [X,Y]:** Specifies the location of the centre of the arena. This information can be obtained from the Ethovision ['background' arena picture](#settings_extra).
 
  - **Arena Radius:** Specifies the radius of the arena. Must be provided in cm.
 
- - **Platform [X,Y]:** Specifies the location of the platform inside the arena. This information can be obtained from the Ethovision 'background' arena picture.
+ - **Platform [X,Y]:** Specifies the location of the platform inside the arena. This information can be obtained from the Ethovision ['background' arena picture](#settings_extra).
 
  - **Platform Radius:** Specifies the radius of the platform. Must be provided in cm.
 
