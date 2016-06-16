@@ -93,7 +93,7 @@ In some cases the two specified animal groups may not contain the same number of
 
 **3.** In order to ease the exclusion process four sort buttons are placed which sort the animal ids by animal speed (**Sort by Speed**), animal path length (**Sort by Path Length**), animal latency (**Sort by Latency**) and animal id value (**Sort by Value**).
 
-**4.** After the appropriate number of animal ids has been reached the **OK** button will become clickable and pressing it would resume the program's result process. Clicking the **Cancel** button would lead back to the [Main Gui](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Getting-Started#GUI).
+**4.** After the appropriate number of animal ids has been reached the **OK** button will become clickable and pressing it would resume the program's result process. Clicking the **Cancel** button would lead back to the [Main GUI](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Getting-Started#GUI).
 
 <br> <br>
 *Note: The [Segmentation Configurations object](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Segmentation) and the [Classification Configurations object](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Classification) are automatically selected from the [Segmentation Configurations Object Path](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Segmentation#seg_obj_path) and the [Classification Configurations Object Path](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Classification#class_path) respectively. If the user wishes to use other objects he needs to change these two paths.*
