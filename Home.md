@@ -1,5 +1,5 @@
 ## What's mwm-ml-gen ##
-**mwm-ml-gen** (mwm-ml-generalised) is the generalised version of **mwm-ml** ([github link](https://github.com/RodentDataAnalytics/mwm-ml), [bitbucket link](https://bitbucket.org/tiagogehring/mwm_trajectories)) which is used for rodent trajectory data analysis.
+**mwm-ml-gen** (**M**orris **W**ater **M**aze - **M**achine **L**earning - **G**eneralized) is the generalised version of **mwm-ml** ([github link](https://github.com/RodentDataAnalytics/mwm-ml), [bitbucket link](https://bitbucket.org/tiagogehring/mwm_trajectories)) which is used for rodent trajectory data analysis.
 
 
 ### History of mwm-ml-gen ###
