@@ -50,5 +50,3 @@ The CSV data format differ between the experiments but each exported Workspace k
 ![data_format_1](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/data_format_1.jpg)
 
 The user will need to provide the cells indicating the animal id, trial number, recorded time, x and y later on the main GUI.
-
-If information about animal groups is not available inside the CSV files and the user wishes to use different animal groups then it should provide them manually (for more information refer to the next section).
