@@ -11,7 +11,7 @@ With the visualization of each segment the user is given the ability to provide 
 4. [Common Issues with the Plot Area](#browse_4)
 
 <a name='browse_1'/>
-### Getting Started & GUI Overview ###
+### Getting Started ###
 In order to start using the GUI a [Segmentation Configuration object](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Segmentation) must be loaded. To load one click on the button *Select Configuration File* and navigate to the location where the Segmentation Configuration object is saved and select it.
 
 When the object is loaded then the user will be able to use the rest of the features of the GUI.
