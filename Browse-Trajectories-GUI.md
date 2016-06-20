@@ -58,6 +58,8 @@ Specifically for each segment the following information are available:
  - Speed
  - Length
 
+*Note: Refer to List-of-Features](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/List-of-Features) for the complete list of features along with their abbreviations.*
+
 **4. Trajectory/Segment Selection and Labelling:** This panel is used for the selection of the segments of each trajectory and their labelling. For more information about the labelling process refer to the following session.
 
  <a name='browse_overview'/>
@@ -76,6 +78,8 @@ The labelled segments can be saved to a CSV file to be used later for the classi
  ![labels file](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/browse_4.jpg)
 
 To load a previously saved labels CSV file click on the load button and navigate to the folder where this file is located.
+
+*Note: Refer to List-of-Labels](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/List-of-Labels) for the complete list of features along with their abbreviations.*
 
 <a name='browse_4'/>
 ### Common Issues with the Plot Area ###
