@@ -83,7 +83,7 @@ Example:
 ### Manually Exclude Animals to Equalize Groups ###
 In some cases the two specified animal groups may not contain the same number of animals. If this happens the user needs to select and exclude animals either from group A or group B to equalize them. This is achieved by an auto-generated GUI which appears only in case the two specified animal groups are not equalized.
 
-#### Equalize Groups GUI ####
+#### The Equalize Groups GUI ####
 
 ![equalize_groups](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/equalize_animal_groups.jpg)
 
