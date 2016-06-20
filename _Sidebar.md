@@ -12,3 +12,8 @@
 * [The Classification process](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Classification)
 * [Results](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Results)
 * [The Browse Trajectories GUI](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Browse-Trajectories-GUI)
+
+**Appendix**
+
+* [List of Features](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/List-of-Features)
+* [List of Tags](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/List-of-Tags)
