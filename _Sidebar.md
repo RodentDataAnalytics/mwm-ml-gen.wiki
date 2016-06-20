@@ -16,4 +16,4 @@
 **Appendix**
 
 * [List of Features](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/List-of-Features)
-* [List of Tags](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/List-of-Tags)
+* [List of Labels](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/List-of-Labels)
