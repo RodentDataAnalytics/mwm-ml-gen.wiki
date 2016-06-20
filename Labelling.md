@@ -11,7 +11,7 @@ As described in the [publication](http://www.nature.com/articles/srep14562), the
 The manual labelling is achieved by using a [Browse Trajectories GUI](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Browse-Trajectories-GUI) which provides a clear visualization of both the trajectories and the segments.
 
 <a name='label_2'/>
-### The Classification Panel ###
+### The Labelling Panel ###
 
 - **Browse Trajectories (Button):** Opens the [Browse Trajectories GUI](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Browse-Trajectories-GUI) for labelling the segments.
 
