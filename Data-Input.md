@@ -15,9 +15,7 @@ This section will describe in depth how to fill the required fields of the main 
 
  - **Format Fields:** The rest of the fields require information from CSV files exported from Ethovision. Each one of these CSVs should contain a cell specifying the animal id and a sequence of cells specifying the location of the animal over Time in X, Y coordinates. These cells needs to be provide in the same way as it is shown in the [picture](#settings_1).
 
- - **The Group Field:** If your data contain animal groups and info about them is not provided in the CSV files then they should be provide manually by creating a custom CSV file, please refer here for a how to guide. 
-
-*Important note: the ID and Group format cells need to be followed (horizontally) by a cell containing a numeric value. The Rec. Time, X and Y cells need to be followed (vertically) by numeric values any empty or non-numeric values (e.g. ' - ' will be excluded.* 
+*Important note: the ID format cells need to be followed (horizontally) by a cell containing a numeric value. The Rec. Time, X and Y cells need to be followed (vertically) by numeric values any empty or non-numeric values (e.g. ' - ' will be excluded.* 
 
  <a name='settings_1'/>
  ![data_input_1](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/gui_1.jpg)
