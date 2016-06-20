@@ -83,7 +83,7 @@ To load a previously saved labels CSV file click on the load button and navigate
 
 <a name='browse_4'/>
 ### Common Issues with the Plot Area ###
-In some cases the Plot Area fail to visualize the arena and the trajectories correctly and this either because the [Experiment Properties](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Data-Input#panel_3) values were wrong or the trajectory data were uncalibrated. The [picture](#visualization_error) below illustrates (from left to right) a case were the Experimental Properties were wrong, a case were the trajectory data were uncalibrated and a case were the Experimental Properties were correct and the trajectory data calibrated.
+In some cases the Plot Area fail to visualize the arena and the trajectories correctly and this either because the [Experiment Properties](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Data-Input#panel_3) values were wrong or the trajectory data were uncalibrated. The picture below illustrates (from left to right) a case were the Experimental Properties were wrong, a case were the trajectory data were uncalibrated and a case were the Experimental Properties were correct and the trajectory data calibrated.
 
  <a name='visualization_error'/>
  ![labels file](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/visualization_error.jpg)
