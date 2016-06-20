@@ -1,7 +1,6 @@
 ### Contents ###
 1. [Setting up the data from Ethovision](#etho_export)
 2. [The CSV data format](#data_format)
-3. [Assign animals to groups manually](#group_format)
 
 <a name='etho_export'/>
 ### Setting up the data from Ethovision ###
@@ -53,18 +52,3 @@ The CSV data format differ between the experiments but each exported Workspace k
 The user will need to provide the cells indicating the animal id, trial number, recorded time, x and y later on the main GUI.
 
 If information about animal groups is not available inside the CSV files and the user wishes to use different animal groups then it should provide them manually (for more information refer to the next section).
-
-<a name='group_format'/>
-### Assign animals to groups manually ###
-
-1. Create a CSV file.
-
-2. On the first column insert (vertically) one-by-one the ids of the animals of the first session. 
-
-3. On the next column insert the animal group in which each animal id belongs to. Note that each group must have a numeric value.
-
-4. Repeat  2 and 3, horizontally, for each session.
-
-Example: Assuming data from three sessions containing four animal groups, then the CSV file should have six columns.
-
-![groups_format_1](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/groups_format_1.jpg)
