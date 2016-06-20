@@ -1,5 +1,7 @@
 For more information about the features refer to the [publication](http://www.nature.com/articles/srep14562).
 
+Main features used in the classification process:
+
 |         Feature        | Abbreviation |
 |:----------------------:|:------------:|
 | Median Radius          | r_12         |
@@ -10,3 +12,11 @@ For more information about the features refer to the [publication](http://www.na
 | Platform Proximity     | P_plat       |
 | Boundary Eccentricity  | ecc          |
 | Longest Loop           | L_max        |
+
+Other features:
+
+|         Feature        | Abbreviation |
+|:----------------------:|:------------:|
+| Latency                | Lat          |
+| Path Length            | L            |
+| Average Speed          | v_m          |
