@@ -45,7 +45,6 @@ The CSV data format differ between the experiments but each exported Workspace k
 
   - a cell indicating the animal id followed by a cell which contains a numeric value,
   - a series of cells recorded time, x, y. Cells that comes below them indicate the location of the animal over time.
-  - Optional: some sets of CSV files may contain information about the animal group in the same way as they contain info about the animal id and trial number.
 
 ![data_format_1](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/data_format_1.jpg)
 
