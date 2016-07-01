@@ -7,7 +7,7 @@ The Results panel contains a series of buttons for the visualization of various 
 4. [Transitions](#res_4)
 5. [Confusion Matrix](#res_5)
 6. [Trans Probabilities](#res_6)
-7. [Manually Exclude Animals to Equalize Groups](#tool_1)
+7. [Manually Exclude Animals for Groups Equalizing](#tool_1)
 
 <a name='res_1'/>
 ### Demo ###
@@ -80,7 +80,7 @@ Example:
 ![metrics](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/results_5.jpg)
 
 <a name='tool_1'/>
-### Manually Exclude Animals to Equalize Groups ###
+### Manually Exclude Animals for Groups Equalizing ###
 In some cases the two specified animal groups may not contain the same number of animals. If this happens the user needs to select and exclude animals either from group A or group B to equalize them. This is achieved by an auto-generated GUI which appears only in case the two specified animal groups are not equalized.
 
 #### The Equalize Groups GUI ####
