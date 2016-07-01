@@ -1,6 +1,6 @@
 ### Contents ###
 1. [Setting up the data from Ethovision](#etho_export)
-2. [The CSV data format](#data_format)
+2. [The exported data format](#data_format)
 
 <a name='etho_export'/>
 ### Setting up the data from Ethovision ###
