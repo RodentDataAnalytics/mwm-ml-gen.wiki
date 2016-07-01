@@ -13,7 +13,7 @@ This section will describe in depth how to fill the required fields of the main 
 
  - **Output Folder:** This field requires a valid path which the program will use to store all the generated results and pictures. Upon running the program for the first time a cache folder is generated (full path: '.../mwm-ml-master/cache/) which the program uses as the default output folder. *Please be aware that new generated results and figures will overwrite the old ones.* 
 
- - **Format Fields:** The rest of the fields require information from CSV files exported from Ethovision. Each one of these CSVs should contain a cell specifying the animal id and a sequence of cells specifying the location of the animal over Time in X, Y coordinates. These cells needs to be provide in the same way as it is shown in the [picture](#settings_1).
+ - **Format Fields:** The rest of the fields require information from the exported files of Ethovision. Each one of these files should contain a cell specifying the animal id and a sequence of cells specifying the location of the animal over Time in X, Y coordinates. These cells needs to be provide in the same way as it is shown in the [picture](#settings_1).
 
 *Important note: the ID format cells need to be followed (horizontally) by a cell containing a numeric value. The Rec. Time, X and Y cells need to be followed (vertically) by numeric values any empty or non-numeric values (e.g. ' - ' will be excluded.* 
 
@@ -23,7 +23,7 @@ This section will describe in depth how to fill the required fields of the main 
 <a name='panel_2'/>
 ### Experiment Settings ###
 
- - **Sessions:** A session specifies a complete experimental process composed of days and trials. Each session needs to have unique animal ids but same animal ids can exist in multiple session (in this case the repeated ids will be assigned with another unique ids). Moreover, in order to use multiple sessions then all of them must have the same number of days and trials/day, the same [experiment properties](#panel_3) and the same [file format](#panel_1). The number of sessions is indicated by the number of folders which contain the exported from Ethovision CSV files.
+ - **Sessions:** A session specifies a complete experimental process composed of days and trials. Each session needs to have unique animal ids but same animal ids can exist in multiple session (in this case the repeated ids will be assigned with another unique ids). Moreover, in order to use multiple sessions then all of them must have the same number of days and trials/day, the same [experiment properties](#panel_3) and the same [file format](#panel_1). The number of sessions is indicated by the number of folders which contain the exported files from Ethovision.
 
  - **Days:** Specifies the number of days that the sessions have.
 
