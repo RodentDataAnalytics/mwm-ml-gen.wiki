@@ -32,6 +32,8 @@
 
 	![data_input_6](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/data_input_6.jpg)
 
+ *Important note: Later versions of Ethovision may not have the 'Comma Separated Values (&#42;.csv)' option. In this case the option 'Excel' should be selected. This option will export the data in XLXS format (&#42;.xlxs)*.
+
 7. Repeat steps 5 and 6 for the rest of the data but each time provide a different prefix name to avoid overwriting your previous exported data. Note, in order to select the next dataset for exporting right-click on its name and select 'Set as Active'.
 
 8. Assuming that there are three datasets and the selected prefixes were 'day1', 'day2' and 'day3' the folder selected for exporting should contain CSV files with the prefix 'day1_', 'day2_' and 'day3_' followed by a unique numeric id.
@@ -39,9 +41,9 @@
 	![data_input_7](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/data_input_7.jpg)
 
 <a name='data_format'/>
-### The CSV data format ###
+### The exported data format ###
 
-The CSV data format differ between the experiments but each exported Workspace keeps the same format over all the exported CSV files. In general each set of CSVs should contain the following:
+The CSV (or XLXS) data format differ between the experiments but each exported Workspace keeps the same format over all the exported files. In general each set of exported files should contain the following:
 
   - a cell indicating the animal id followed by a cell which contains a numeric value,
   - a series of cells recorded time, x, y. Cells that comes below them indicate the location of the animal over time.
