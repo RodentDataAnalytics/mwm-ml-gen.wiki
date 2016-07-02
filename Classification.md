@@ -1,4 +1,4 @@
-The classification process requires a segmentation object created by the [Segmentation process](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Segmentation) and a file containing [Labelling Data](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Labelling). Furthermore, a predefined number of clusters needs to be provided (an ideal number can be found by using the [Num of Clusters](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Labelling#num_clusters_button) functionality). 
+The classification process requires a segmentation object created by the [Segmentation process](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Segmentation) and a file containing [Labelling Data](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Labelling). Furthermore, a predefined number of clusters needs to be provided (an ideal number can be found by using the [Num of Clusters](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Labelling#num_clusters_button) functionality. 
 
 ### Contents ###
 1. [Classification Overview](#class_1)
