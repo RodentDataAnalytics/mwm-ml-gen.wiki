@@ -17,6 +17,7 @@
 
 * [List of Features](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/List-of-Features)
 * [List of Labels](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/List-of-Labels)
+* [Flowcharts](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Diagrams)
 
 **Version History**
 
