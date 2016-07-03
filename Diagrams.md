@@ -7,19 +7,19 @@
 <a name='diag_overview'/>
 ### Overview ###
 
-![overview](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/diag_overview.jpg)
+![overview](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/diag_overview.png)
 
 <a name='diag_segmentation'/>
 ### Segmentation ###
 
-![segmentation](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/diag_segmentation.jpg)
+![segmentation](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/diag_segmentation.png)
 
 <a name='diag_labelling'/>
 ### Labelling ###
 
-![labelling](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/diag_labelling.jpg)
+![labelling](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/diag_labelling.png)
 
 <a name='diag_classification'/>
 ### Classification ###
 
-![classification](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/diag_classification.jpg)
+![classification](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/diag_classification.png)
