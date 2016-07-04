@@ -32,7 +32,7 @@ The segmentation process works as follows: each trajectory is divided into *N* s
 <a name='seg_3'/>
 ### Assigning Animals to Groups ###
 
-Upon pressing the 'Segmentation' button the following dialog box pops-up:
+Upon pressing the 'Segmentation' button the following dialogue box pops-up:
 
  <a name='animal_groups_1'/>
  ![animal groups question](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/animal_groups_1.jpg)
