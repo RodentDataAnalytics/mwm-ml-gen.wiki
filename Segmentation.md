@@ -46,19 +46,20 @@ Upon pressing the 'Segmentation' button the following dialogue box pops-up:
 - **Animal IDs:** This listbox lists all the animal IDs of the selected session. To change the session use the navigation buttons **<= =>** (previous session / next session). The listbox allows multi-selection.
 - **Group Number & Assign:** The 'Assign' button assigns (the selected from the listbox) animal ID(s) to a group specified by a number provided in the empty textfield. The groups need to be numeric and the empty value is also allowed as a group number.
 - **Table:** The table shows all the animal IDs for all the session and the groups they are assigned to.
-- **Save** The 'Save' button creates a CSV file containing all the animal IDs and the groups they are assigned to. An example of such a file is shown in the picture below:
+
+- **Save:** The 'Save' button creates a CSV file containing all the animal IDs and the groups they are assigned to. An example of such a file is shown in the picture below:
 
  <a name='animal_groups_2'/>
  ![animal groups GUI](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/groups_format_1.jpg)
 
-- **Load** The 'LOad' button loads a CSV file containing animal groups. The Table is updated accordingly.
+- **Load:** The 'Load' button loads a CSV file containing animal groups. The Table is updated accordingly.
 
-- **Cancel** Automatically all animals are assigned to the same group named group 1 and the Segmentation process begins.
-- **OK** All animals are assigned to the groups as shown on the Table. Animals that are not assigned to any group (Group_# is empty), then the following dialog box pops-up:
+- **Cancel:** Automatically all animals are assigned to the same group named group 1 and the Segmentation process begins.
+- **OK:** All animals are assigned to the groups as shown on the Table. Animals that are not assigned to any group (Group_# is empty), then the following dialogue box pops-up:
 
  <a name='animal_groups_3'/>
  ![ungrouped animals](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/animal_groups_3.jpg)
 
-- **No:** The user is returned to the previous GUI..
+- **No:** The user is returned to the previous GUI.
 - **Yes:** Animals without group are automatically assigned to Group X, where X equals the the first available number that the user hasn't used (e.g. if group numbers 1,3,4 already exists then X will be equal to 1. if group numbers 1,2,3 already exists then X will be equal to 4). The program then continues with the Segmentation process.
 
