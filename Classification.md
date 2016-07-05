@@ -11,7 +11,7 @@ As described in the [Labelling process](https://github.com/RodentDataAnalytics/m
 <a name='class_2'/>
 ### The Classification Panel ###
 
- - **Number of Clusters:** Specifies the predefined number of target clusters. To identify an ideal number the [Num of Clusters](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Labelling#num_clusters_button) functionality) functionality should be used.
+ - **Number of Clusters:** Specifies the predefined number of target clusters. To identify an ideal number the [Num of Clusters](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Labelling#num_clusters_button) functionality functionality should be used.
  
 - **Classify (Button):** Runs the Classification proccess. In order to run this process a [Segmentation Configurations object](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Segmentation) and a labelling data CSV file needs to be provided (by default the program uses the ones specified in the [Segmentation Configurations Object Path](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Segmentation#seg_obj_path) and in the [Labelling Data Path](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Labelling#lab_data_path)). During this process, the program classifies all the segments and computes some common classification metrics (error, percentage of classified and unclassified segments, etc). When the process is finished the classification results and metrics are stored inside an object called *[classification\_configs\_#id](#note_id_class)* which is stored inside the specified [Output Folder](#https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Data-Input#panel_1).
 
