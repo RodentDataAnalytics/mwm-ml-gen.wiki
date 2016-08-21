@@ -13,6 +13,9 @@
 * [Results](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Results)
 * [The Browse Trajectories GUI](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Browse-Trajectories-GUI)
 
+**The Menu Bar**
+* [Options --> Figure Configurations](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Figure-Configurations)
+
 **Appendix**
 
 * [List of Features](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/List-of-Features)
