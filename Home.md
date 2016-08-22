@@ -10,7 +10,7 @@ Due to the publicity of the work of Gehring, T. V. et al., there was  the demand
 
 
 ## What's new with mwm-ml-gen ##
-- Accepts exported custom CSV or XLXS files from [Noldus](http://www.noldus.com/) [Ethovision](http://www.noldus.com/animal-behavior-research/products/ethovision-xt) software and custom experimental setups.
+- Accepts exported custom CSV or XLXS or TXT files from [Noldus](http://www.noldus.com/) [Ethovision](http://www.noldus.com/animal-behavior-research/products/ethovision-xt) software and custom experimental setups.
 - Has an improved and easy to use graphical user interface for trajectory analysis, labelling and classification.
 - Much faster in data processing and analysis.
 
