@@ -20,7 +20,7 @@ Figures are now generated correctly (issue https://github.com/RodentDataAnalytic
 
 ###TXT file support###
 
-Later versions of Ethovion do not have the option of exporting the trajectory data in CSV format, but only in Excel (.&#42;xlsx) and Text (.&#42;txt). For this reason the support of both CSV and XLSX as well as TXT formats is introduced.
+Later versions of Ethovion do not have the option of exporting the trajectory data in CSV format, but only in Excel (.&#42;xlsx) and Text (.&#42;txt). For this reason the support of TXT format is also introduced.
 
 ###Figure Configurations###
 
