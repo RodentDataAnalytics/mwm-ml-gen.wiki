@@ -8,6 +8,10 @@ This section provides an overview of the **mwm-ml-gen** functionalities. For in-
 ### The Main Graphical User Interface (GUI) ###
 ![GUI](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/gui.jpg)
 
+**Run with MATLAB:**
+
+Type ```gui``` in the command line.
+
 **Paths and Files Format:**
 
 In this panel the user specifies the input folder containing his data, the output folder in which the generated results, figures and objects will be saved and the specific format of his data. 
