@@ -1,4 +1,4 @@
-For more information about the labels refer to the [publication](http://www.nature.com/articles/srep14562).
+For more information about the strategies refer to the [publication](http://www.nature.com/articles/srep14562).
 
 |         Label         | Abbreviation | # |
 |:---------------------:|:------------:|---|
