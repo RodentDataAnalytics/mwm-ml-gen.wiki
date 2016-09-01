@@ -27,4 +27,6 @@ Later versions of Ethovion do not have the option of exporting the trajectory da
 The user now has the ability to specify the generated figures' properties (font, text size, line width) and the figures' export format. Available export formats: fig, jpeg, png, eps, svg, pdf, bmp, tif.
 
 ###About MAC Release###
-The MAC release does not include the console window. The user needs to see the generated text files for the numerical values (p-values, confusion matrix, transition probabilities).
+- The MAC release does not include the console window. The user needs to see the generated text files for the numerical values (p-values, confusion matrix, transition probabilities).
+
+- The MAC release cannot read and parse EXCEL files. Users are advised to use TXT and CSV file format on MACs.
