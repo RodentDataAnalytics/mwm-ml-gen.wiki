@@ -14,7 +14,7 @@
 
 * The software generates a number of files during execution. These files are organized into folders into the output folder the user has specified ([issue](https://github.com/RodentDataAnalytics/mwm-ml-gen/issues/55)).
 * Updated classification procedure  ([issue](https://github.com/RodentDataAnalytics/mwm-ml-gen/issues/54)).
-* Partly addressed the issue of coordinates and calibration ([issue]https://github.com/RodentDataAnalytics/mwm-ml-gen/issues/47)).
+* Partly addressed the issue of coordinates and calibration ([issue](https://github.com/RodentDataAnalytics/mwm-ml-gen/issues/47)).
 * User has the option to exclude files or animal groups ([issue](https://github.com/RodentDataAnalytics/mwm-ml-gen/issues/43)).
 
 
