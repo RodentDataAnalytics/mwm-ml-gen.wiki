@@ -5,10 +5,16 @@
 ###Major Changes###
 
 - Redesigned software and code
-- New graphical user interface which includes an updated way of parsing 
+- Updated classification procedure
+- New graphical user interface which includes an updated way of parsing info from exported Ethovision files
+- User has the ability to define his/her own labels
 - Both Windows and MAC installer.
 
 ###Minor Changes###
+
+- Trajectory track: full file name is used as the track
+- All the generated CSV files have headers
+
 
 ###Bugs and issues fixed###
 
@@ -16,19 +22,10 @@
 * Updated classification procedure  ([issue](https://github.com/RodentDataAnalytics/mwm-ml-gen/issues/54)).
 * Partly addressed the issue of coordinates and calibration ([issue](https://github.com/RodentDataAnalytics/mwm-ml-gen/issues/47)).
 * User has the option to exclude files or animal groups ([issue](https://github.com/RodentDataAnalytics/mwm-ml-gen/issues/43)).
+* User has the ability to create his/her own labels ([issue](https://github.com/RodentDataAnalytics/mwm-ml-gen/issues/36)).
+* Trajectory track: full file name is used as the track ([issue](https://github.com/RodentDataAnalytics/mwm-ml-gen/issues/33)).
+* All the generated CSV files have headers ([issue](https://github.com/RodentDataAnalytics/mwm-ml-gen/issues/16)).
 
 
 ## Details ##
 
-###TXT file support###
-
-Later versions of Ethovion do not have the option of exporting the trajectory data in CSV format, but only in Excel (.&#42;xlsx) and Text (.&#42;txt). For this reason the support of TXT format is also introduced.
-
-###Figure Configurations###
-
-The user now has the ability to specify the generated figures' properties (font, text size, line width) and the figures' export format. Available export formats: fig, jpeg, png, eps, svg, pdf, bmp, tif.
-
-###About MAC Release###
-- The MAC release does not include the console window. The user needs to see the generated text files for the numerical values (p-values, confusion matrix, transition probabilities).
-
-- The MAC release cannot read and parse EXCEL files. Users are advised to use TXT and CSV file format on MACs.
