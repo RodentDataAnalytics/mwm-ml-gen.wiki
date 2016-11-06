@@ -2,17 +2,6 @@
 
 * [Home](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki)
 
-**How to Use (up to version 2.0.0)**
-
-* [Getting Started](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Getting-Started-v2)
-* [Data Preparation](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Data-Preparation-v2)
-* [Data Input](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Data-Input-v2)
-* [The Segmentation process](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Segmentation-v2)
-* [The Labelling process](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Labelling-v2)
-* [The Classification process](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Classification-v2)
-* [Results](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Results-v2)
-* [The Browse Trajectories GUI](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Browse-Trajectories-GUI-v2)
-
 **How to Use**
 
 * [Getting Started](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Getting-Started)
@@ -38,3 +27,14 @@
 * [3.0.0](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Version-3.0.0)
 * [2.0.0](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Version-2.0.0)
 * [1.1.0](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Version-1.1.0)
+
+**How to Use (up to version 2.0.0)**
+
+* [Getting Started](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Getting-Started-v2)
+* [Data Preparation](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Data-Preparation-v2)
+* [Data Input](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Data-Input-v2)
+* [The Segmentation process](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Segmentation-v2)
+* [The Labelling process](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Labelling-v2)
+* [The Classification process](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Classification-v2)
+* [Results](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Results-v2)
+* [The Browse Trajectories GUI](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Browse-Trajectories-GUI-v2)
