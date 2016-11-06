@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki)
 
-**How to Use (up to version 2.0.0) **
+**How to Use (up to version 2.0.0)**
 
 * [Getting Started](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Getting-Started-v2)
 * [Data Preparation](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Data-Preparation-v2)
@@ -13,7 +13,7 @@
 * [Results](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Results-v2)
 * [The Browse Trajectories GUI](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Browse-Trajectories-GUI-v2)
 
-**How to Use **
+**How to Use**
 
 * [Getting Started](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Getting-Started)
 * [Data Preparation](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Data-Preparation)
