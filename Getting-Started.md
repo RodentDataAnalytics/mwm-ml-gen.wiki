@@ -1,57 +1,46 @@
 This section provides an overview of the **mwm-ml-gen** functionalities. For in-depth explanations please choose your topic from the sidebar on the right.
 
 ### Contents ###
-1. [Main Screen](#GUI)
-2. [New Project](#BROWSE)
-3. [Segmentation]
-4. [Labelling]
-5. [Classification]
-6. [Results]
+1. [Main Menu](#GUI)
+2. [New Project](#NEW)
+3. [Segmentation](#SEGMENTATION)
+4. [Labelling](#LABELLING)
+5. [Classification](#CLASSIFICATION)
+6. [Results](#RESULTS)
 
 <a name='GUI'/>
-### The Main Graphical User Interface (GUI) ###
-![GUI](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/v3/main_gui.jpg)
+### Main Menu ###
+![main gui](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/demo_main.jpg)
 
-**Run with MATLAB:**
+The main menu contains all the necessary tools for completing a behavioural analysis of a Morris Water Maze experimentation. The different steps of the analysis are arranged into distinctive panels starting from starting a new project or loading an existing one to generating various results.
 
-Type ```main_gui``` in the command line.
+During the analysis various files are generating which are arranged inside the specific folder the user has selected for his project; these files includes MATLAB MAT-files (.mat), which can be opened in MATLAB, comma separated values files (.csv), text files (.txt) and image files saved into various format such as JPEGs (.jpg) and PNG (.png). The numerical results are always generated inside CSV and TXT files and the graphs are exported into the user's defined format. 
 
-**Paths and Files Format:**
+<a name='NEW'/>
+### New Project ###
+![new project](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/demo_new.jpg)
 
-In this panel the user specifies the input folder containing his data, the output folder in which the generated results, figures and objects will be saved and the specific format of his data. 
+When a new project has been specified the extracted data from Ethovision can be loaded for a pre-processing stage. In this stage the user can select with which animals he wants to work with, arrange them into groups and test his experimental properties by plotting their trajectories.
 
-Note: as default output folder the folder ./cache is used. This folder is automatically created on the software's home folder upon the first run of the program.
+<a name='SEGMENTATION'/>
+### Segmentation ###
 
-**Experiment Settings:**
+In the segmentation stage the animal trajectories are split into overlapping segments with length and percentage of overlap specified from the user. In this stage the 8 features for the whole trajectories and the segments are also computed.
 
-In this panel the user specifies the experimental setup of his data, how many sessions are available and how many days they are containing and how many trials were performed each day.
+<a name='LABELLING'/>
+### Labelling ###
+![labelling](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/demo_browse.jpg)
 
-**Experiment Properties:**
+In the labelling stage the user is provided with a graphical interface to visualize the trajectories and the segments and put appropriate labels to a portion of the segments. The is also the ability of exporting the labelled segments to JPEG-image files.
 
-In this panel the user specifies the setup of his experiment, such as the dimensions of the arena and the platform as well as their location in place.
+<a name='CLASSIFICATION'/>
+### Classification ###
+![classification](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/demo_classification.jpg)
 
-**Save & Load Settings:**
+The classification procedure has been updated to produce more accurate results. The user has the ability either to use the default settings or specify his own by manually configure or the available settings. 
 
-The user can save or load the above settings to or from a .MAT file.
+<a name='RESULTS'/>
+### Results ###
+![Results](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/demo_results.jpg)
 
-**Segmentation:**
-
-The segmentation panel requires input of the panels described above as well as the setup of the segmentation process. During this process the user's data are loaded, processed and the resulted trajectories are then slitted into segments.
-
-**Labelling and Classification:**
-
-Following the segmentation panel the labelling & classification panel requires as an input the labels data and the output of the segmentation process in order to classify all the trajectories segments.
-
-**Results:**
-
-The results panel contains buttons which present the results and generate figures similar to the ones shown in the [publication](http://www.nature.com/articles/srep14562).
-
-<a name='BROWSE'/>
-### The Browse Trajectories GUI ###
-![BROWSE](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/browse_trajectories.jpg)
-
-This GUI is used as a tool to help the user to provide labels for the trajectories segments. 
-
-Upon loaded, either from the Main GUI (button: Browse Trajectories) or by the command line (command: browse_trajectories), this tool can be used to visualize the trajectories and their segments as well as to indicate various info and statistics such as animal average speed, animal latency, features values, segments length, etc.
-
-With the visualization of each segment the user is given the ability to provide accurate labels and save his labelling work in order to use it latter for the classification process.
+Various results in graphical and numerical way can be generated by the program such as: common metrics (latency, speed, path length), average path length of each strategy implemented by the animals, the probabilities for the animals to switch between the different strategies, the number of transactions between strategies, etc.
