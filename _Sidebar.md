@@ -4,8 +4,8 @@
 
 **How to Use**
 
-* [Getting Started](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Getting-Started)
-* [Data Preparation](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Data-Preparation)
+* [Getting started](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Getting-Started)
+* [Data preparation](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Data-Preparation)
 * [Starting a new project](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Starting-a-new-project)
 * [The Segmentation process](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Segmentation)
 * [The Labelling process](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Labelling)
