@@ -10,6 +10,10 @@ This section describes in depth how to start a new project and load your exporte
 <a name='newproject_1'/>
 ### Create a new project ###
 
-On the main menu press the button **``New Project``** and on the pop-up window specify a project name and the location in which your project will be created (the default path is the folder: My Documents > MWMGEN). Press **``New Project``** to continue
+On the main menu press the button **``New Project``** and on the pop-up window specify a project name and the location in which your project will be created (the default path is the folder: My Documents > MWMGEN). Press **``OK``** to continue
 
 ![new project](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/newproject_1.jpg)
+
+<a name='newproject_1'/>
+### Data format ###
+
