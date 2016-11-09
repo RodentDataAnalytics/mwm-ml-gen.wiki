@@ -20,11 +20,11 @@ On the main menu press the button **``New Project``** and on the pop-up window s
  - **Trajectory Raw Data:** This field requires a valid path in which the exported data from Ethovision are located. Each subfolder inside the specified folder will be assumed that contains a different experiment session. Each session needs to have at least one file (thus if the specified folder or any subfolders are empty then no session will be created for them). The [picture](#settings_1) below shows accepted input folder arrangements.
 
  <a name='settings_1'/>
- ![new project](https://github.com/avouros/Wiki-Material/tree/master/roda/v3/input_1.jpg)
+ ![data input](https://github.com/avouros/Wiki-Material/tree/master/roda/v3/input_1.jpg)
 
  - **Format Fields:** These fields require information from the exported files of Ethovision. Each one of these files should contain a cell specifying the animal id and a sequence of cells specifying the location of the animal over Time in X, Y coordinates. These cells needs to be provide in the same way as it is shown in the [picture](#settings_1) and has to be unique. There is also the option of providing multiple values by separating them with comma, such as _ID Field: rat,id_. The [picture](#settings_2) below shows how to fill the format fields.
 
  <a name='settings_1'/>
- ![new project](https://github.com/avouros/Wiki-Material/tree/master/roda/v3/input_2.jpg)
+ ![format input](https://github.com/avouros/Wiki-Material/tree/master/roda/v3/input_2.jpg)
 
 *Important note: the ID format cells need to be followed (horizontally) by a cell containing a numeric value. The Rec. Time, X and Y cells need to be followed (vertically) by numeric values any empty or non-numeric values (e.g. ' - ' will be excluded).* 
