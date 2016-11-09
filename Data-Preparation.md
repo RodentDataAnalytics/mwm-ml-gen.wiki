@@ -50,4 +50,4 @@ The CSV (or XLXS) data format differ between the experiments but each exported W
 
 ![data_format_1](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/data_format_1.jpg)
 
-The cells indicating the animal id, recorded time, x and y will be required later when a project is being created.
+The cells indicating the animal id, recorded time, x and y will be required later when a new project is being created.
