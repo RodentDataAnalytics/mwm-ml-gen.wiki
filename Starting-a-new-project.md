@@ -68,3 +68,6 @@ If the above steps has been followed the table should not contain any NaN values
 
 By using the **``Sort by``** options the table can be sorted by each of its columns ascending or descending order. Moreover if all the animals of a particular group needs to be excluded the **``Exclude group``** options give the ability to exclude a whole group or re-include all the groups by selecting the 'None' option.
 
+<a name='newproject_6'/>
+### Properties and plotting ###
+
