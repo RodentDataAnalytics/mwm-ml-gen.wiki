@@ -54,3 +54,12 @@ The merging panel is used to set up the merging procedure. Having generating the
 As an advanced merging technique there is also the ability to select multiple classifiers pools from the list. In this case equal number of classifiers will be taken from each pool and the majority rule will be applied only to the matched segments (since each classifier pool applies to a different segmentation given that both segmentations have the same length but different overlap some segments will be the same in both segmentations).
 
 When the classification is finished the user can close this window and return to the main menu.
+
+<a name='class_4'/>
+### Similarity Check ###
+
+Similarity check can be useful for the measuring of the classification results from two different classifiers pools. There is the option of performing similarity between 'files' which applies to two classifiers or two merged classifiers (the product of performing majority voting) or 'folders' which applies to two classifiers pools or two merged classifiers pools (the product of performing majority voting more than one times).
+
+![similarity check](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/classification_4.jpg)
+
+Upon pressing **``Refresh``** button the For each classifier or classification the table will show how many segments for each strategy have been detected and their difference. In case of huge difference between two merged classifications the user may detect the inability of a specific classifiers pool to distinguish between certain classes (usually because not enough labels have been provided), which may cause errors in the similarity of his results.
