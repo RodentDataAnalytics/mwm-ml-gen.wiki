@@ -17,9 +17,9 @@ As described in the publication of [Gehring, Tiago V., et al.](http://www.nature
 
 - **``Browse Trajectories``** Opens a new window in which the user can visualize the segments in order to label them (for more information refer to [Browse Trajectories](#label_3)).
 
-- ``**Default Labels**`` will list all the different labelling of this project. In case a labelling is not shown press the **``Refresh``** button. The default labels specifies with which labelling the user wants to proceed and its name specifies the number of entered labels and in which segmentation it is applied (for example labels_1301_250_09-19OCT2016.mat means that 1301 were given to the segments of the segmentation with segment length of 250cm and overlap 90%, while the rest of the name followed by the ' - ' is a custom made note).
+- **``Default Labels``** will list all the different labelling of this project. In case a labelling is not shown press the **``Refresh``** button. The default labels specifies with which labelling the user wants to proceed and its name specifies the number of entered labels and in which segmentation it is applied (for example labels_1301_250_09-19OCT2016.mat means that 1301 were given to the segments of the segmentation with segment length of 250cm and overlap 90%, while the rest of the name followed by the ' - ' is a custom made note).
 
-- ``**Labelling Quality**`` runs the classification procedure using [10-fold cross validation](https://en.wikipedia.org/wiki/Cross-validation_(statistics)) ten times and generates three graphs which indicates the labelling quality (for more information refer to [Labelling Quality](#label_4)).
+- **``Labelling Quality``** runs the classification procedure using [10-fold cross validation](https://en.wikipedia.org/wiki/Cross-validation_(statistics)) ten times and generates three graphs which indicates the labelling quality (for more information refer to [Labelling Quality](#label_4)).
 
 <a name='label_3'/>
 ### The Classification Panel ###
