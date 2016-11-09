@@ -94,3 +94,5 @@ After specifying the above properties the animal trajectories can be plotted by 
 
 <a name='plot_options'/>
 ![settings](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/newproject_02.jpg)
+
+Finally, when the desired animals are selected and the experiment properties specified the button **``Finalize & Proceed``** will close this screen and the Main Menu will appear again.
