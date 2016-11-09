@@ -11,7 +11,6 @@
 * [The Labelling process](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Labelling)
 * [The Classification process](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Classification)
 * [Results](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Results)
-* [The Browse Trajectories GUI](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Browse-Trajectories-GUI)
 
 **The Menu Bar**
 * [Options](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Figure-Configurations)
@@ -21,6 +20,7 @@
 * [List of Features](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/List-of-Features)
 * [List of Labels](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/List-of-Labels)
 * [Flowcharts](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Diagrams)
+* [The Project Folder](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/The-Project-Folder)
 
 **Version History**
 
