@@ -38,3 +38,4 @@
 * [The Classification process](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Classification-v2)
 * [Results](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Results-v2)
 * [The Browse Trajectories GUI](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Browse-Trajectories-GUI-v2)
+* [Flowcharts](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Diagrams-v2)
