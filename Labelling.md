@@ -35,7 +35,7 @@ In the publication of [Gehring, Tiago V., et al.](http://www.nature.com/articles
 2. **Undefined Segments (%):** The percentage of segments belonging to clusters that could not be mapped to a single class.
 3. **Trajectory Coverage(%):** The percentage of the full swimming paths that are covered by at least one segment of a known class.
 
-[quality metrics](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/num_of_clusters_3.jpg)
+![quality metrics](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/num_of_clusters_3.jpg)
 
 Afterwards the number of clusters was chosen based on the classification with the lowest error and undefined segments and the maximum coverage. 
 
