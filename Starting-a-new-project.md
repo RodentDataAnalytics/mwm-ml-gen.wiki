@@ -13,7 +13,7 @@ This section describes in depth how to start a new project and load your exporte
 
 On the main menu press the button **``New Project``** and on the pop-up window specify a project name and the location in which your project will be created (the default path is the folder: My Documents > MWMGEN). Press **``OK``** to continue
 
-![new project](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/newproject_1.jpg)
+![new project](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/newproject_01.jpg)
 
 <a name='newproject_2'/>
 ### Data format ###
@@ -64,10 +64,33 @@ When these two field are filled pressing the **``Refresh``** button will activat
 
 If the above steps has been followed the table should not contain any NaN values and the Exclude column should be activated. By ticking the checkbox inside a cell of the Exclude column this particular file will be excluded from this project. Each time the **``Refresh``** button or any checkbox is pressed the program checks for consistency between the Days and the Trials field with the number of non excluded animal IDs meaning that if for example we have a total of 12 trials over all the Days then each animal ID needs to exist 12 times per session inside the table. Any animal that is excluded or do not meet the criterion described before will be excluded and its Available (last column) value will be 0.
 
-![settings](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/newproject_7.jpg)
+![select animals ](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/newproject_7.jpg)
 
 By using the **``Sort by``** options the table can be sorted by each of its columns ascending or descending order. Moreover if all the animals of a particular group needs to be excluded the **``Exclude group``** options give the ability to exclude a whole group or re-include all the groups by selecting the 'None' option.
 
 <a name='newproject_6'/>
 ### Properties and plotting ###
 
+In the properties panel the arena specifications needs to be defined along with the trial timeout.
+
+ - **Trial Timeout:** Specifies the time that the animal has in order to find the platform. Must be provided in seconds.
+
+ - **Centre [X,Y]:** Specifies the location of the center of the arena. This information should be defined during the calibration procedure with Ethovision. In case it is unknown then it can be obtained from the Ethovision ['background' arena picture](#settings_extra) although in that case the exact position needs to be provided.
+
+ - **Arena Radius:** Specifies the radius of the arena. Must be provided in cm.
+
+ - **Platform [X,Y]:** Specifies the location of the platform inside the arena. Given that the center of the arena is known from the calibration process, the platform location is easy to be calculated. This information can also be obtained from the Ethovision ['background' arena picture](#settings_extra).
+
+  <a name='settings_extra'/>
+ ![data input arena](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/gui_9.jpg)
+
+ - **Platform Radius:** Specifies the radius of the platform. Must be provided in cm.
+
+ - **FlipX & FlipY** In case the platform appears in the wrong position, ticking one of these two checkboxes or both will position the platform to the correct quadrant.
+
+ ![settings](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/newproject_8.jpg)
+
+After specifying the above properties the animal trajectories can be plotted by using the plotter options on the left side of the screen. In order to plot the trajectory number needs to be specified (according to the table's enumeration) and then the **``OK``** button be pressed. The buttons **``<=``** and **``=>``** can be used to plot the previous and the next trajectory, while the buttons [**``Arena``**](#plot_options), [**``Trajectory``**](#plot_options) and [**``Both``**](#plot_options) plot either only the arena or only the trajectory or both the arena and trajectory. Always the trajectory needs to be inside the arena and in case of errors the arena properties needs to be re-specified.
+
+<a name='plot_options'/>
+![settings](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/newproject_02.jpg)
