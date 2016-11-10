@@ -62,4 +62,4 @@ Similarity check can be useful for the measuring of the classification results f
 
 ![similarity check](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/classification_4.jpg)
 
-Upon pressing **``Refresh``** button the For each classifier or classification the table will show how many segments for each strategy have been detected and their difference. In case of huge difference between two merged classifications the user may detect the inability of a specific classifiers pool to distinguish between certain classes (usually because not enough labels have been provided), which may cause errors in the similarity of his results.
+Upon pressing **``Refresh``** button the For each classifier or classification the table will show how many segments for each strategy have been detected and their difference. In case of huge difference between two merged classifications, the inability of a specific classifiers pool to distinguish between certain classes (usually because not enough labels have been provided) may be detected, which in turn may cause errors on the consistency of the results.
