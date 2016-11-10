@@ -47,36 +47,36 @@ The segmentation folder is populated when the user presses the button **``Save``
 <a name='folder_classification'/>
 ### Folder: classification ###
 
-The classification folder contains subfolder which host a number of MAT-files (.mat) depending on the classification setting used to generate the classifiers. Each subfolder has a different name specified by the number of labels given, and the segmentation settings: `class _ [number of labels] _ [number of segments] _ [segments length] _ [segments overlap] [optional: -user note]`. Each classifier, MAT-file (.mat), has again a distinctive name: `classification _ configs _ [number of segments] _ [number of labels] _ [default number of clusters].mat`
+The classification folder contains subfolder which host a number of MAT-files (.mat) depending on the classification setting used to generate the classifiers. It is populated by either pressing the button **``Default``** of the main menu or the button **``Generate Classifiers``** of the Classification (Advanced) window. Each subfolder has a different name specified by the number of labels given, and the segmentation settings: `class _ [number of labels] _ [number of segments] _ [segments length] _ [segments overlap] [optional: -user note]`. Each classifier, MAT-file (.mat), has again a distinctive name: `classification _ configs _ [number of segments] _ [number of labels] _ [default number of clusters].mat`
 
 <a name='folder_Mclassification'/>
 ### Folder: Mclassification ###
 
-The classification folder contains subfolder which host an equal number of MAT-files (.mat) and TEXT-files (.txt) depending on the classification setting used to generate the final classification (merged results of the different classifiers). Each subfolder has a distinctive name: `class _ [number of labels] _ [number of segments] _ [segments length] _ [segments overlap] _ [number of classifiers used] _ [number of iterations] _ [merging rule] [optional: -user note].mat`.
+The classification folder contains subfolder which host an equal number of MAT-files (.mat) and TEXT-files (.txt) depending on the classification setting used to generate the final classification (merged results of the different classifiers). It is populated by either pressing the button **``Default``** of the main menu or the button **``Merge``** of the Classification (Advanced) window. Each subfolder has a distinctive name: `class _ [number of labels] _ [number of segments] _ [segments length] _ [segments overlap] _ [number of classifiers used] _ [number of iterations] _ [merging rule] [optional: -user note].mat`.
 
 **merging rule**
 
 - _Majority voting:_ `mr [value of threshold]`.
 
-Each MAT-files (.mat) inside each subfolder is named after: `merged _ [number].mat`. Each equivalent TEXT-files (.txt) is named after: unlabelled _ segs _ [number].txt. In both cases [number] starts from 1 and ends at the [number of iterations]. 
+Each MAT-files (.mat) inside each subfolder is named after: `merged _ [number].mat`. Each equivalent TEXT-files (.txt) is named after: `unlabelled _ segs _ [number].txt`. In both cases [number] starts from 1 and ends at the [number of iterations]. 
 
 The format of the TEXT-files (.txt) depends on the [merging  rule] used:
 
 **merging rule = Majority voting:**
 
- - Line 1: [number of segments] _ [list of classifiers used, identified by their default number of clusters, separated with dot '.'].
+ ![unlabelled_segs_# example](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/project_2.jpg)
+
+ - Line 1: `[number of segments] _ [list of classifiers used, identified by their default number of clusters, separated with dot '.']`.
 
  - Line 2: total segments marked as undefined: 'Total: [total number]'.
 
- - Line 3: total segments marked as undefined because of equal votes between two or more strategies: 'Undecided: [undecided number]'.
+ - Line 3: total segments marked as undefined because of equal votes between two or more strategies: `Undecided: [undecided number]`.
 
- - Line 4: A list of all the segments of [3].
+ - Line 4+: A list of all the segments of [Line 3].
 
- - Line [undecided number] + 1: In case of threshold more than zero the number of clusters marked as undefined because of the threshold: 'Threshold: [a number]'.
+ - Line 602: In case of threshold more than zero the number of clusters marked as undefined because of the threshold: `Threshold: [a number]`.
 
- - Line [undecided number] + 2: A list of all the segments of [Line [undecided number] + 1].
-
- ![unlabelled_segs_# example](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/project_2.jpg)
+ - Line 603+: A list of all the segments of [Line 602]
 
 <a name='folder_results'/>
 ### Folder: results ###
