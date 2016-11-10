@@ -19,22 +19,64 @@ Each project expands inside the specific folder specified when it was created. I
 <a name='file_pname'/>
 ### File: project_name ###
 
-
+The CONFIG-file (.cfg) is used when the user wish to load a previous project. It is asked when the button **``Load Project``** is pressed from the main menu.
 
 <a name='folder_settings'/>
 ### Folder: settings ###
 
+The settings folder is populated when the user presses the button **``Finalize & Proceed``** of the New Project window. It contains 4 MAT-files:
+
+- **animal_groups.mat:** holds the animal groups specified by the user.
+
+- **my_trajectories.mat:** holds information about the loaded trajectories.
+
+- **new_properties.mat:** holds the experiment settings and properties specified by the user.
+
+- **tags.txt:** holds information about the specified strategies of this project (abbreviation, name, id for distinguish each strategy and color, linestyle for plotting it).
+
 <a name='folder_segmentation'/>
 ### Folder: segmentation ###
+
+The segmentation folder is populated when the user presses the button **``Segmentation``** of the main menu. It contains only MAT-files (.mat) and their number depends on the number of different segmentations. Each file has a different name specified by the segmentation settings: `segmentation _ configs _ [number of segments] _ [segments length] _ [segments overlap].mat`.
 
 <a name='folder_labels'/>
 ### Folder: labels ###
 
+The segmentation folder is populated when the user presses the button **``Save``** of the Browse Trajectories window. It contains equal amount of MAT-files (.mat) and CSV-files (.csv) and their number depends on the number of different labelling that was performed. Each duo of MAT-file and CSV-file has a different name specified by the segmentation settings and the number of labels given for that segmentation: `labels _ [number of labels] _ [segments length] _ [segments overlap] [optional: -user note].mat`.
+
 <a name='folder_classification'/>
 ### Folder: classification ###
 
+The classification folder contains subfolder which host a number of MAT-files (.mat) depending on the classification setting used to generate the classifiers. Each subfolder has a different name specified by the number of labels given, and the segmentation settings: `class _ [number of labels] _ [number of segments] _ [segments length] _ [segments overlap] [optional: -user note]`. Each classifier, MAT-file (.mat), has again a distinctive name: `classification _ configs _ [number of segments] _ [number of labels] _ [default number of clusters].mat`
+
 <a name='folder_Mclassification'/>
 ### Folder: Mclassification ###
+
+The classification folder contains subfolder which host an equal number of MAT-files (.mat) and TEXT-files (.txt) depending on the classification setting used to generate the final classification (merged results of the different classifiers). Each subfolder has a distinctive name: `class _ [number of labels] _ [number of segments] _ [segments length] _ [segments overlap] _ [number of classifiers used] _ [number of iterations] _ [merging rule] [optional: -user note].mat`.
+
+**merging rule**
+
+- _Majority voting:_ `mr [value of threshold]`.
+
+Each MAT-files (.mat) inside each subfolder is named after: `merged _ [number].mat`. Each equivalent TEXT-files (.txt) is named after: unlabelled _ segs _ [number].txt. In both cases [number] starts from 1 and ends at the [number of iterations]. 
+
+The format of the TEXT-files (.txt) depends on the [merging  rule] used:
+
+**merging rule = Majority voting:**
+
+ - Line 1: [number of segments] _ [list of classifiers used, identified by their default number of clusters, separated with dot '.'].
+
+ - Line 2: total segments marked as undefined: 'Total: [total number]'.
+
+ - Line 3: total segments marked as undefined because of equal votes between two or more strategies: 'Undecided: [undecided number]'.
+
+ - Line 4: A list of all the segments of [3].
+
+ - Line [undecided number] + 1: In case of threshold more than zero the number of clusters marked as undefined because of the threshold: 'Threshold: [a number]'.
+
+ - Line [undecided number] + 2: A list of all the segments of [Line [undecided number] + 1].
+
+ ![unlabelled_segs_# example](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/project_2.jpg)
 
 <a name='folder_results'/>
 ### Folder: results ###
