@@ -5,7 +5,7 @@
 ### Figure Configurations ###
 Options about the generated figures properties and exporting. 
 
-![figure configurations](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/mwm-ml-gen-beta/pictures/options_figure_configurations.jpg)
+![figure configurations](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/options_figure_configurations.jpg)
 
  - **FontName:** List of available fonts.
 
