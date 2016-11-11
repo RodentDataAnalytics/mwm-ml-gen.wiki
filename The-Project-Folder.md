@@ -26,6 +26,8 @@ The CONFIG-file (.cfg) is used when the user wish to load a previous project. It
 
 The settings folder is populated when the user presses the button **``Finalize & Proceed``** of the New Project window. It contains 4 MAT-files:
 
+- **animal_groups.csv:** file containing the animal groups specified by the user. This file can be load when assigning animal groups.
+
 - **animal_groups.mat:** holds the animal groups specified by the user.
 
 - **my_trajectories.mat:** holds information about the loaded trajectories.
