@@ -23,7 +23,7 @@ In case the user specifies two animal groups with uneven number of animals then 
 
 Example:
 
-![metrics](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/results_1.jpg)
+![metrics](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/results_1.jpg)
 ```
 Friedman p-value (latency [s]): 0.154238
 Friedman p-value (speed [cm/s]): 1.9846e-08
@@ -38,9 +38,9 @@ In case the user specifies two animal groups with uneven number of animals then 
 
 Example:
 
-![metrics](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/results_2a.jpg)
-![metrics](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/results_2b.jpg)
-![metrics](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/results_2c.jpg)
+![metrics](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/results_2a.jpg)
+![metrics](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/results_2b.jpg)
+![metrics](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/results_2c.jpg)
 ```
 Class: thigmotaxis	p_frdm: 0.0138572
 Class: incursion	p_frdm: 0.00232876
@@ -58,7 +58,7 @@ Generates a figure showing the number of transitions between strategies adopted 
 
 Example:
 
-![metrics](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/results_3.jpg)
+![metrics](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/results_3.jpg)
 ```
 p_frdm: 0.0471534
 ```
@@ -69,7 +69,7 @@ Calculates the confusion matrix for the classification of the segments. Values a
 
 Example:
 
-![metrics](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/results_4.jpg)
+![metrics](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/results_4.jpg)
 
 <a name='res_6'/>
 ### Transition Probabilities (Trans Probabilities) ###
@@ -77,7 +77,7 @@ Calculates the transition probabilities of strategies adopted by the animals wit
 
 Example:
 
-![metrics](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/results_5.jpg)
+![metrics](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/results_5.jpg)
 
 <a name='tool_1'/>
 ### Manually Exclude Animals for Groups Equalizing ###
@@ -85,7 +85,7 @@ In some cases the two specified animal groups may not contain the same number of
 
 #### The Equalize Groups GUI ####
 
-![equalize_groups](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/equalize_animal_groups.jpg)
+![equalize_groups](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/equalize_animal_groups.jpg)
 
 **1.** Information on how many animals exist in each of the two specified groups and how many animals need to be removed from one of them in order for both groups to have the same number of animals.
 
