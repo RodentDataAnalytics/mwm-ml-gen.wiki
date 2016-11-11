@@ -82,7 +82,7 @@ In the properties panel the arena specifications needs to be defined along with 
  - **Platform [X,Y]:** Specifies the location of the platform inside the arena. Given that the center of the arena is known from the calibration process, the platform location is easy to be calculated. This information can also be obtained from the Ethovision ['background' arena picture](#settings_extra).
 
   <a name='settings_extra'/>
- ![data input arena](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/gui_9.jpg)
+ ![data input arena](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/gui_9.jpg)
 
  - **Platform Radius:** Specifies the radius of the platform. Must be provided in cm.
 
