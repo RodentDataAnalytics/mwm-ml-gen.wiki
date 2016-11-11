@@ -6,7 +6,7 @@ This section provides an overview of the **mwm-ml-gen** functionalities. For in-
 
 <a name='GUI'/>
 ### The Main Graphical User Interface (GUI) ###
-![GUI](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/gui.jpg)
+![GUI](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/gui.jpg)
 
 **Run with MATLAB:**
 
@@ -44,7 +44,7 @@ The results panel contains buttons which present the results and generate figure
 
 <a name='BROWSE'/>
 ### The Browse Trajectories GUI ###
-![BROWSE](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/browse_trajectories.jpg)
+![BROWSE](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/browse_trajectories.jpg)
 
 This GUI is used as a tool to help the user to provide labels for the trajectories segments. 
 
