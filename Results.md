@@ -55,7 +55,7 @@ Generates two CSV-files (.csv) which holds the results, one contains numerical r
 <a name='EQUALIZE'/>
 ### The Friedman's Test ###
 
-In case two animal groups are specified with uneven number of animals then a some animals needs to be excluded from the group with the most animals in order for both groups to have the same number of animals. This is a requirement of the [Friedman's test](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Classification). To discard animals the following window will appear:
+In case two animal groups are specified with uneven number of animals then a some animals needs to be excluded from the group with the most animals in order for both groups to have the same number of animals. This is a requirement of the [Friedman's test](https://en.wikipedia.org/wiki/Friedman_test). To discard animals the following window will appear:
 
 ![equalize_groups](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/equalize_animal_groups.jpg)
 
