@@ -7,30 +7,30 @@
 
 1. Open Ethovision and select File-->Open Workspace.
 
-	![data_input_1](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/data_input_1.jpg)
+	![data_input_1](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/data_input_1.jpg)
 
 2. On the dialogue box navigate to the folder containing the Ethovision's EWS file and open it.
 
-	![data_input_2](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/data_input_2.jpg)
+	![data_input_2](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/data_input_2.jpg)
 
 3. Each Workspace file differ. The one used for this example contains data from three separate days, learning day 1 to learning day 3 (with bold letters the selected 'active' dataset is indicated).
 
-	![data_input_3](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/data_input_3.jpg)
+	![data_input_3](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/data_input_3.jpg)
 
 4. To export the data first press the button 'Analyze Data' (the last button of the main tab). 
 
-	![data_input_4](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/data_input_4.jpg)
+	![data_input_4](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/data_input_4.jpg)
 
 5. Afterwards select File-->Export-->Parameters & Raw Data. 
 
-	![data_input_5](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/data_input_5.jpg)
+	![data_input_5](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/data_input_5.jpg)
 
 6. A dialogue box will appear. Fill it as below:
 	- *File Prefix:* press 'Browse...' and navigate to a folder were you want the data to be extracted then give an appropriate  prefix name for example 'day1'.
 	- *Save as Type:* select 'Comma Separated Values (*.csv)'.
 	- *Include:* tick all the checkboxes
 
-	![data_input_6](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/data_input_6.jpg)
+	![data_input_6](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/data_input_6.jpg)
 
  *Important note: Later versions of Ethovision may not have the 'Comma Separated Values (&#42;.csv)' option. In this case the option 'Excel' should be selected. This option will export the data in XLXS format (&#42;.xlxs)*.
 
@@ -38,7 +38,7 @@
 
 8. Assuming that there are three datasets and the selected prefixes were 'day1', 'day2' and 'day3' the folder selected for exporting should contain CSV files with the prefix 'day1_', 'day2_' and 'day3_' followed by a unique numeric id.
 
-	![data_input_7](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/data_input_7.jpg)
+	![data_input_7](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/data_input_7.jpg)
 
 <a name='data_format'/>
 ### The exported data format ###
@@ -48,6 +48,6 @@ The CSV (or XLXS) data format differ between the experiments but each exported W
   - a cell indicating the animal id followed by a cell which contains a numeric value,
   - a series of cells recorded time, x, y. Cells that comes below them indicate the location of the animal over time.
 
-![data_format_1](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/data_format_1.jpg)
+![data_format_1](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/data_format_1.jpg)
 
 The user will need to provide the cells indicating the animal id, recorded time, x and y later on the main GUI.
