@@ -22,4 +22,4 @@ As described in the [Labelling process](https://github.com/RodentDataAnalytics/m
 *Note: the generated id has the following format DATE (yyyy-mm-dd) & TIME (hh-mm), for example classification\_configs\_2016-07-13-17-45 means the classification object created on 13/July/2016 at 17:45*
  
  <a name='classification_pic'/>
- ![segmentation](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/gui_7.jpg)
+ ![segmentation](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/gui_7.jpg)
