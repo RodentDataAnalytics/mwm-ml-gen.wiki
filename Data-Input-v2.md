@@ -18,7 +18,7 @@ This section will describe in depth how to fill the required fields of the main 
 *Important note: the ID format cells need to be followed (horizontally) by a cell containing a numeric value. The Rec. Time, X and Y cells need to be followed (vertically) by numeric values any empty or non-numeric values (e.g. ' - ' will be excluded.* 
 
  <a name='settings_1'/>
- ![data_input_1](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/gui_1.jpg)
+ ![data_input_1](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/gui_1.jpg)
 
 <a name='panel_2'/>
 ### Experiment Settings ###
@@ -32,7 +32,7 @@ This section will describe in depth how to fill the required fields of the main 
 *Important note: the program automatically converts the trials per day to trials per session meaning that if the sequence 4,4,4 is provided then the program requires to find each animal id 12 times (4+4+4) per session. Any animal participated on less or more trials will be excluded.*
 
  <a name='settings_2'/>
- ![data_input_2](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/gui_2.jpg)
+ ![data_input_2](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/gui_2.jpg)
 
 <a name='panel_3'/>
 ### Experiment Properties ###
@@ -52,12 +52,12 @@ This section will describe in depth how to fill the required fields of the main 
  - **View Arena (Button)** Vizualizes the arena. 
 
  <a name='settings_extra'/>
- ![data_input_extra](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/gui_9.jpg)
+ ![data_input_extra](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/gui_9.jpg)
 
 *Important note: after defining the Experiment Properties always vizualize the arena to make sure that your settings are correct.*
 
  <a name='settings_3'/>
- ![data_input_3](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/gui_3.jpg)
+ ![data_input_3](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/gui_3.jpg)
 
 <a name='buttons_1'/>
 ### Save and Load Settings ###
@@ -69,4 +69,4 @@ The [Paths & Files Format](#panel_1), [Experiment Settings](#panel_2) and [Exper
  - **Load Button:** opens a dialog box for loading the above properties from a MAT file.
 
  <a name='settings_4'/>
- ![data_input_4](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/gui_4.jpg)
+ ![data_input_4](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/gui_4.jpg)
