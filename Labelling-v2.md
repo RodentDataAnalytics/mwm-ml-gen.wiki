@@ -23,14 +23,14 @@ The manual labelling is achieved by using a [Browse Trajectories GUI](https://gi
 - **Num of Clusters (Button):** Due to the fact that the program uses a clustering algorithm for the classification process, an ideal number of clusters needs to be defined. In order for such a number to be found the user is provided with a GUI which can be used to indicate the impact of the number of clusters on the clustering performance. This GUI becomes available with the press of this button. For more information about how to use this GUI refer to the section below.
 
  <a name='labelling_pic'/>
- ![segmentation](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/gui_6.jpg)
+ ![segmentation](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/gui_6.jpg)
 
 <a name='label_3'/>
 ### Finding an ideal Number of Clusters ###
 
 The main purpose of this GUI is to run the clustering process a couple of times with different number of clusters and propose an ideal number of clusters for the classification process. The amount of times that the clustering process will run is defined by the **Min number of Clusters**, **Max number of Clusters** and **Step**. These three parameters are translated as: _Run the clustering process for **Min number of Clusters** and repeat by increasing the number of clusters by **Step** until you reach **Max number of Clusters**_. The user should note that the **Step** can be increased/decreased by 5 and the **Min number of Clusters** and **Max number of Clusters** can be increased/decreased by **Step**. Also the minimum number of clusters cannot surpass the maximum number of clusters.
 
- ![graphs](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/num_of_clusters_1.jpg)
+ ![graphs](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/num_of_clusters_1.jpg)
 
 After the clustering process has been executed the number of times defined, the table on the left side of the GUI will be filled with proposed ideal numbers of clusters. Each row of the table will contain: 
 
@@ -42,7 +42,7 @@ After the clustering process has been executed the number of times defined, the 
 
 The program will attempt to list only the numbers of clusters which manage to bring satisfactory results (low percentages of Errors and Undefined and high percentage of Coverage). In case such numbers cannot be found the table will display the results from all the clustering processes. In case of the latter it is highly possible that the partial labelling is poorly and that more (or more accurate) labels are needed.
 
- ![graphs](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/num_of_clusters_2.jpg)
+ ![graphs](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/num_of_clusters_2.jpg)
 
 The rest of the GUI:
 
@@ -50,7 +50,7 @@ The rest of the GUI:
 
 - **Show Graphs:** Generates a series of graphs showing (a) the percentage of classification errors; (b) the percentage of segments belonging to clusters that could not be mapped to a single class *(continuous lines: two-stage clustering, dashed lines: single stage clustering)*; (c) the percentage of the full swimming paths that are covered by at least one segment of a known class. Through these graphs the user can determine the ideal number of clusters that needs to be used for the [Classification process](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Classification).
 
- ![graphs](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/num_of_clusters_3.jpg)
+ ![graphs](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/num_of_clusters_3.jpg)
 
 - **OK:** Activated only if a checkbox form the table is checked. Closes the GUI and returns the selected Number of Clusters to the Main GUI.
 
