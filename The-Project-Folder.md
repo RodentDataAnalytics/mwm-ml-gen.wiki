@@ -82,3 +82,5 @@ The format of the TEXT-files (.txt) depends on the [merging  rule] used:
 
 <a name='folder_results'/>
 ### Folder: results ###
+
+see [Results](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Results).
