@@ -27,7 +27,7 @@ The segmentation process works as follows: each trajectory is divided into *N* s
 *Note: the generated id has the following format DATE (yyyy-mm-dd) & TIME (hh-mm), for example segmentation\_configs\_2016-07-13-17-45 means the segmentation object created on 13/July/2016 at 17:45*
  
  <a name='segmentation_pic'/>
- ![segmentation](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/gui_5.jpg)
+ ![segmentation](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/gui_5.jpg)
 
 <a name='seg_3'/>
 ### Assigning Animals to Groups ###
@@ -35,13 +35,13 @@ The segmentation process works as follows: each trajectory is divided into *N* s
 Upon pressing the 'Segmentation' button the following dialogue box pops-up:
 
  <a name='animal_groups_1'/>
- ![animal groups question](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/animal_groups_1.jpg)
+ ![animal groups question](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/animal_groups_1.jpg)
 
 - **No:** No groups, all animals will belong to the same group named group 1.
 - **Yes:** The user is directed to another the following GUI:
 
  <a name='animal_groups_2'/>
- ![animal groups GUI](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/animal_groups_2.jpg)
+ ![animal groups GUI](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/animal_groups_2.jpg)
 
 - **Animal IDs:** This listbox lists all the animal IDs of the selected session. To change the session use the navigation buttons **<= =>** (previous session / next session). The listbox allows multi-selection.
 - **Group Number & Assign:** The 'Assign' button assigns (the selected from the listbox) animal ID(s) to a group specified by a number provided in the empty textfield. The groups need to be numeric and the empty value is also allowed as a group number.
@@ -50,7 +50,7 @@ Upon pressing the 'Segmentation' button the following dialogue box pops-up:
 - **Save:** The 'Save' button creates a CSV file containing all the animal IDs and the groups they are assigned to. An example of such a file is shown in the picture below:
 
  <a name='animal_groups_2'/>
- ![animal groups GUI](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/groups_format_1.jpg)
+ ![animal groups GUI](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/groups_format_1.jpg)
 
 - **Load:** The 'Load' button loads a CSV file containing animal groups. The Table is updated accordingly.
 
@@ -58,7 +58,7 @@ Upon pressing the 'Segmentation' button the following dialogue box pops-up:
 - **OK:** All animals are assigned to the groups as shown on the Table. Animals that are not assigned to any group (Group_# is empty), then the following dialogue box pops-up:
 
  <a name='animal_groups_3'/>
- ![ungrouped animals](https://github.com/RodentDataAnalytics/mwm-ml-gen/blob/master/pictures/animal_groups_3.jpg)
+ ![ungrouped animals](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/animal_groups_3.jpg)
 
 - **No:** The user is returned to the previous GUI.
 - **Yes:** Animals without group are automatically assigned to Group X, where X equals the the first available number that the user hasn't used (e.g. if group numbers 1,3,4 already exists then X will be equal to 1. if group numbers 1,2,3 already exists then X will be equal to 4). The program then continues with the Segmentation process.
