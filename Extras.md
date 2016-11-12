@@ -1,5 +1,5 @@
 ### Contents ###
-1. [Figure Configurations](#opt_1)
+1. [Options > Figure Configurations](#opt_1)
 
 <a name='opt_1'/>
 ### Figure Configurations ###
