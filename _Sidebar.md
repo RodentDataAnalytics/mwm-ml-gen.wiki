@@ -11,11 +11,10 @@
 * [The Labelling process](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Labelling)
 * [The Classification process](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Classification)
 * [Results](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Results)
-
-**Walkthrough**
-* [Demo 1](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Demonstration-1)
+* [Walkthrough](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Demonstration)
 
 **The Menu Bar**
+
 * [Options](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Figure-Configurations)
 
 **Appendix**
