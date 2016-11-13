@@ -22,7 +22,7 @@ Generates three figures showing the (a) the escape latency; (b) the average move
 
 Any result will be saved on the [results folder](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/The-Project-Folder) of the project.
 
-![metrics](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/demo_main.jpg)
+![metrics](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/results_1.jpg)
 
 <a name='STRATEGIES'/>
 ### Strategies ###
@@ -31,12 +31,16 @@ Generates figures showing the average segment lengths for each strategy adopted 
 
 Any result will be saved on the [results folder](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/The-Project-Folder) of the project inside a folder with name `Strategies-class _ [number of labels] _ [number of segments] _ [segments length] _ [segments overlap] _ [number of classifiers used] _ [number of iterations] _ [merging rule] [optional: -user note]`. This folder will contain a number of subfolders depending on the [number of iterations] used to generate the selected default classification named after `g[animal group(s)]res_[x]` ([x] equals 1 to [number of iterations]) and one more subfolder `g[animal group(s)]res_summary`. Each of these subfolders will contain the figures exported in image files (their format specified by the main menu [options](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Figure-Configurations), the data of the figures exported in CSV-files (.csv) and a TEXT-file (.txt) containing the p-values of the Friedman test in case of two animal groups. Specifically the final 'summary' subfolder will contain the figures expressing the average of all the generated results, again exported in image files and their data saved in CSV-files (.csv), and in addition it will contain two more files: one CSV-file (.csv) containing a summary of all the p-values with an additional column having a score showing the agreement, and two figures, exported in image files, expressing the summary of all the p-values using a box plot.
 
+![metrics](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/results_2.jpg)
+
 <a name='TRANSITIONS'/>
 ### Transitions ###
 
 Generates a figure showing the number of transitions between strategies adopted by the animals over the trials. Requires a [default segmentation](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Segmentation) and a [default classification](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Classification) to be selected in order to run and in case more than one animal groups are specified then a dialog box with pop-up asking for which one or two groups the result will be generated. If two groups are provided then the white lines will refer to the first specified group and the black lines to the second. Moreover, in this case, the p-values of the Friedman test will be computed (see [Friedman Test](#EQUALIZE)).  This process will be repeated [number of iterations](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Classification) times.
 
 Any result will be saved on the [results folder](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/The-Project-Folder) of the project inside a folder with name `Transitions-class _ [number of labels] _ [number of segments] _ [segments length] _ [segments overlap] _ [number of classifiers used] _ [number of iterations] _ [merging rule] [optional: -user note]`. This folder will contain a number of subfolders depending on the [number of iterations] used to generate the selected default classification named after `g[animal group(s)]res_[x]` ([x] equals 1 to [number of iterations]) and one more subfolder `g[animal group(s)]res_summary`. Each of these subfolders will contain a figure exported in image files (their format specified by the main menu [options](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Figure-Configurations), the data of the figures exported in CSV-files (.csv) and a TEXT-file (.txt) containing the p-values of the Friedman test in case of two animal groups. Specifically the final 'summary' subfolder will contain the figures expressing the average of all the generated results, again exported in image files and their data saved in CSV-files (.csv), and in addition it will contain two more files: one CSV-file (.csv) containing a summary of all the p-values with an additional column having a score showing the agreement, and two figures, exported in image files, expressing the summary of all the p-values using a box plot.
+
+![metrics](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/results_3.jpg)
 
 <a name='PROBABILITIES'/>
 ### Probabilities ###
@@ -45,12 +49,16 @@ Calculates the transition probabilities of strategies adopted by the animals wit
 
 Any result will be saved on the [results folder](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/The-Project-Folder) of the project inside a folder with name `Transitions-class _ [number of labels] _ [number of segments] _ [segments length] _ [segments overlap] _ [number of classifiers used] _ [number of iterations] _ [merging rule] [optional: -user note]`. This folder will contain a number of subfolders depending on the [number of iterations] used to generate the selected default classification named after `g[animal group(s)]res_[x]` ([x] equals 1 to [number of iterations]) and one more subfolder `g[animal group(s)]res_summary`. Each of these subfolders a TEXT-file (.txt) containing the results. The final 'summary' subfolder will contain the average results exported in a CSV-file (.csv).
 
+![metrics](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/results_4.jpg)
+
 <a name='STATISTICS'/>
 ### Class Statistics ###
 
 Calculates the number of strategies detected by each classification along with the average. Requires a [default segmentation](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Segmentation) and a [default classification](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Classification) to be selected in order to run.
 
 Generates two CSV-files (.csv) which holds the results, one contains numerical results and the other percentages.
+
+![metrics](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/results_5.jpg)
 
 <a name='EQUALIZE'/>
 ### The Friedman Test ###
