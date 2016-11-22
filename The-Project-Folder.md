@@ -80,7 +80,7 @@ The format of the TEXT-files (.txt) depends on the [merging  rule] used:
 
  - Line 603+: A list of all the segments of [Line 602]
 
- ![common_undefined.csv example](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/project_2.jpg)
+ ![common_undefined.csv example](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/project_3.jpg)
 
  - Trajectory: Trajectory which contains the segment.
 
