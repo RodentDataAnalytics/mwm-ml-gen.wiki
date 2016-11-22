@@ -56,7 +56,7 @@ Any result will be saved on the [results folder](https://github.com/RodentDataAn
 
 Calculates the number of strategies detected by each classification along with the average. Requires a [default segmentation](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Segmentation) and a [default classification](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Classification) to be selected in order to run.
 
-Generates two CSV-files (.csv) which holds the results, one contains numerical results and the other percentages.
+Generates two CSV-files (.csv) which holds the results, one contains numerical results and the other percentages. These files are generated inside the subfolder `statistics-class _ [number of labels] _ [number of segments] _ [segments length] _ [segments overlap] _ [number of classifiers used] _ [number of iterations] _ [merging rule] [optional: -user note]`.
 
 ![statistics](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/results_5.jpg)
 
@@ -77,3 +77,8 @@ In case two animal groups are specified with uneven number of animals then a som
 
 <a name='OTHER'/>
 ### Other Results ###
+
+- The folder `exported_pics_segmentation_[number]` contains image files (.jpeg) of the segments exported via [Browse Trajectories](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Labelling#label_3). Each file has a specific name `traj[number].jpeg` or `traj[number]seg[number].jpeg` showing the exact location of the trajectory or segment.
+
+- The folder `labels _ [number of labels] _ [segments length] _ [segments overlap] _ cross _ validation` contains the three figures of [Labelling Quality](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Labelling#label_4) and a CSV-file (.csv) containing the figures' values. 
+
