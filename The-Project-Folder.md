@@ -46,7 +46,7 @@ The segmentation folder is populated when the user presses the button **``Segmen
 
 The labels folder is populated when the user presses the button **``Save``** of the Browse Trajectories window. It contains equal amount of MAT-files (.mat) and CSV-files (.csv) and their number depends on the number of different labelling that was performed. Each duo of MAT-file and CSV-file has a different name specified by the segmentation settings and the number of labels given for that segmentation: `labels _ [number of labels] _ [segments length] _ [segments overlap] [optional: -user note].mat`.
 
-Other subfolders may also exist here (`labels _ [number of labels] _ [segments length] _ [segments overlap] _ check`). These subfolders are containing MAT-files (.mat) and are produced by clicking the button `[Labelling Quality](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Labelling#label_4)`. These MAT-files (.mat) will be able to re-generate the figures of [Labelling Quality](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Labelling#label_4) more quickly next time that this button is pressed.
+Other subfolders may also exist here (`labels _ [number of labels] _ [segments length] _ [segments overlap] _ check`). These subfolders are containing MAT-files (.mat) and are produced by clicking the button [Labelling Quality](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Labelling#label_4). These MAT-files (.mat) will be able to re-generate the figures of [Labelling Quality](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Labelling#label_4) more quickly the next time that this button is pressed.
 
 <a name='folder_classification'/>
 ### Folder: classification ###
