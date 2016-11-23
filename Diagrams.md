@@ -7,7 +7,7 @@
 <a name='diag_overview'/>
 ### Overview ###
 
-![overview](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/diag_overview.png)
+![overview](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/diagram_1.png)
 
 <a name='diag_segmentation'/>
 ### Segmentation ###
