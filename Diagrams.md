@@ -1,7 +1,7 @@
 ### Contents ###
 1. [Overview](#diag_overview)
-2. [Segmentation](#diag_segmentation)
-3. [Labelling](#diag_labelling)
+2. [Input](#diag_input)
+3. [Segmentation](#diag_segmentation)
 4. [Classification](#diag_classification)
 
 <a name='diag_overview'/>
@@ -9,17 +9,17 @@
 
 ![overview](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/diagram_1.jpg)
 
+<a name='diag_input'/>
+### Input###
+
+![input](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/diagram_2.jpg)
+
 <a name='diag_segmentation'/>
-### Segmentation ###
+### Segmentation###
 
-![segmentation](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/diag_segmentation.png)
-
-<a name='diag_labelling'/>
-### Labelling ###
-
-![labelling](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/diag_labelling.png)
+![segmentation](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/diagram_3.jpg)
 
 <a name='diag_classification'/>
 ### Classification ###
 
-![classification](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/diag_classification.png)
+![classification](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/diagram_4.jpg)
