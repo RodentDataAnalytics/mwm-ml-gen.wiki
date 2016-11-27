@@ -20,7 +20,7 @@ The demo button runs a full analysis on the original rat data from EPFL (see [Ge
 
 Generates three figures showing the (a) the escape latency; (b) the average movement speed and (c) the average path length of the animals over the trials for one or two animal groups. Requires a [default segmentation](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Segmentation) to be selected in order to run and in case more than one animal groups are specified then a dialog box with pop-up asking for which one or two groups the result will be generated. If two groups are provided then the white lines will refer to the first specified group and the black lines to the second. Moreover, in this case, the p-values of the Friedman test will be computed (see [Friedman Test](#EQUALIZE)). 
 
-Any result will be saved on the [results folder](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/The-Project-Folder) of the project.
+Any result will be saved on the [results folder](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/The-Project-Folder) of the project in a subfolder called `metrics`.
 
 ![metrics](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/results_1.jpg)
 
