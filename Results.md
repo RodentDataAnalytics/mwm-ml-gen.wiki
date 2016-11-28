@@ -54,11 +54,17 @@ Any result will be saved on the [results folder](https://github.com/RodentDataAn
 <a name='STATISTICS'/>
 ### Class Statistics ###
 
-Calculates the number of strategies detected by each classification along with the average. Requires a [default segmentation](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Segmentation) and a [default classification](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Classification) to be selected in order to run.
+Calculates the number of strategies detected by each merged classifier along with the average and computes the agreement between the merged classifiers. Requires a [default segmentation](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Segmentation) and a [default classification](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Classification) to be selected in order to run.
 
-Generates two CSV-files (.csv) which holds the results, one contains numerical results and the other percentages. These files are generated inside the subfolder `statistics-class _ [number of labels] _ [number of segments] _ [segments length] _ [segments overlap] _ [number of classifiers used] _ [number of iterations] _ [merging rule] [optional: -user note]`.
+Generates two CSV-files (.csv) which holds the results, one contains numerical results and the other percentages. These files are generated inside the subfolder `statistics-class _ [number of labels] _ [number of segments] _ [segments length] _ [segments overlap] _ [number of classifiers used] _ [number of iterations] _ [merging rule] [optional: -user note]`. 
 
 ![statistics](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/results_5.jpg)
+
+Moreover, it generates a series of CSV-files (.csv) which contain the agreement of each merged classifier with the other merged classifiers (results also exported in MAT-format (.mat)):
+
+![statistics](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/results_6.jpg)
+
+Finally the overall confusion matrix of the classification agreement is generated and exported as an image file, `confusion_matix_icon1.[specified image format]`, a CSV-file (.csv), `confusion_matrix.csv` and a MAT-file (.mat),  `confusion_matrix.mat`.
 
 <a name='EQUALIZE'/>
 ### The Friedman Test ###
