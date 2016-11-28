@@ -62,9 +62,11 @@ Generates two CSV-files (.csv) which holds the results, one contains numerical r
 
 Moreover, it generates a series of CSV-files (.csv) which contain the agreement of each merged classifier with the other merged classifiers (results also exported in MAT-format (.mat)):
 
-![statistics](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/results_6.jpg)
+![agreement](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/results_6.jpg)
 
 Finally the overall confusion matrix of the classification agreement is generated and exported as an image file, `confusion_matix_icon1.[specified image format]`, a CSV-file (.csv), `confusion_matrix.csv` and a MAT-file (.mat),  `confusion_matrix.mat`.
+
+![confusion matrix](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/results_7.jpg)
 
 <a name='EQUALIZE'/>
 ### The Friedman Test ###
