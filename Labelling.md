@@ -33,7 +33,7 @@ When the segmentation file loads the window will fill with various information a
 
 ![browse activated](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/labelling_02.jpg)
 
-1. **Plotter:** The plotter visualizes the whole trajectories or their segments. The buttons **``<=``** and **``=>``** can be used to move to the next or the previous trajectory, alternatively the trajectory ID number can be specified in the field and, if the ID is valid the specified trajectory will appear, by pressing the **``OK``** button.
+1. **Plotter:** The plotter visualizes the whole trajectories or their segments. The buttons **``<=``** and **``=>``** can be used to move to the next or the previous trajectory, alternatively the trajectory ID number can be specified in the field and, if the ID is valid the specified trajectory will appear, by pressing the **``OK``** button. The red • specifies the starting point of the trajectory while the red ○ the ending point.
 
 2. **Tables:**  The Trajectory table shows various info of the selected trajectory such as is numeric ID, the animal ID and group in which this trajectory belong to, etc. The Segment table shows various info of the selected segment of the selected trajectory such as its numeric ID, its starting point (offset) and a list of all its [features](http://www.nature.com/articles/srep14562) (the complete list of features can be found in the appendix section, [List of Features](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/List-of-Features)).
 
