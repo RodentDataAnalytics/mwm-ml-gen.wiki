@@ -62,9 +62,9 @@ The classification folder contains subfolder which host an equal number of MAT-f
 
 - _Majority voting:_ `mr [value of threshold]`.
 
-Each MAT-files (.mat) inside each subfolder is named after: `merged _ [number].mat`. Each equivalent TEXT-files (.txt) is named after: `unlabelled _ segs _ [number].txt`. In both cases [number] starts from 1 and ends at the [number of iterations]. Finally there is also an CSV-File, `common_undefined.csv`, which contains which segments and for how many times the Majority Voting resulted to no winner.
+Each MAT-files (.mat) inside each subfolder is named after: `merged _ [number].mat`. Each equivalent TEXT-files (.txt) is named after: `unlabelled _ segs _ [number].txt`. In both cases [number] starts from 1 and ends at the [number of iterations]. Finally there is also an CSV-File (.csv), `common_undefined.csv`, which contains which segments and for how many times the Majority Voting resulted to no winner.
 
-The format of the TEXT-files (.txt) depends on the [merging  rule] used:
+The format of the TEXT-files (.txt) as well as the format of the CSV-File (.csv) depend on the [merging  rule] used:
 
 **merging rule = Majority voting:**
 
