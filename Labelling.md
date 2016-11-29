@@ -46,7 +46,7 @@ When enough segments are labelled the labels can be saved by pressing the **``sa
 <a name='label_4'/>
 ### Labelling Quality ###
 
-In the publication of [Gehring, Tiago V., et al.](http://www.nature.com/articles/srep14562) in order to classify the segments the algorithm was needed a pre-defined [number of clusters](https://en.wikipedia.org/wiki/Determining_the_number_of_clusters_in_a_data_set). In order to find a number that would yield optimal results the classification procedure was running a couple of times (8 times, using number of clusters 30 to 120 with increment of 10) with different number of clusters and for each different number of clusters the [10-fold cross validation](https://en.wikipedia.org/wiki/Cross-validation_(statistics)) was used to generate three metrics for this specific classification.
+In the publication of [Gehring, Tiago V., et al.](http://www.nature.com/articles/srep14562) in order to classify the segments the algorithm was needed a pre-defined [number of clusters](https://en.wikipedia.org/wiki/Determining_the_number_of_clusters_in_a_data_set). In order to find a number that would yield optimal results the classification procedure was running a couple of times (8 times, using number of clusters 30 to 100 with increment of 10) with different number of clusters and for each different number of clusters the [10-fold cross validation](https://en.wikipedia.org/wiki/Cross-validation_(statistics)) was used to generate three metrics for this specific classification.
 
 1. **Classification Error(%):** The percentage of classification error.
 2. **Undefined Segments (%):** The percentage of segments belonging to clusters that could not be mapped to a single class.
