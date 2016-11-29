@@ -15,4 +15,6 @@ Due to the publicity of the work of Gehring, T. V. et al., there was  the demand
 - Much faster in data processing and analysis.
 
 ## About this wiki ##
-This wiki is focused only on **mwm-ml-gen**. 
+This wiki is focused only on **mwm-ml-gen**. Each major version (excluding version 1 has its own section).
+
+Latest software version: 3.1.0
