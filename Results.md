@@ -64,9 +64,9 @@ Moreover, it generates a series of CSV-files (.csv) which contain the agreement 
 
 ![agreement](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/results_6.jpg)
 
-Finally the overall confusion matrix of the classification agreement is generated and exported as an image file (multiple files may be generated each one holding a 10x10 grid of the overall matrix. In that case the 10x10 grid will move from up to down and from right to left), `confusion_matix_icon1.[specified image format]`, a CSV-file (.csv), `confusion_matrix.csv` and a MAT-file (.mat),  `confusion_matrix.mat`.
+Finally an overall 'agreement matrix' of the classification agreement is generated and exported as an image file (multiple files may be generated each one holding a 10x10 grid of the overall matrix. In that case the 10x10 grid will move from up to down and from right to left), `agreement _matix_icon1.[specified image format]`, a CSV-file (.csv), `agreement _matrix.csv` and a MAT-file (.mat),  `agreement _matrix.mat`.
 
-![confusion matrix](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/results_7.jpg)
+![agreement  matrix](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/results_7.jpg)
 
 <a name='EQUALIZE'/>
 ### The Friedman Test ###
