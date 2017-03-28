@@ -5,21 +5,25 @@
 4. [Classification](#diag_classification)
 
 <a name='diag_overview'/>
+
 ### Overview ###
 
 ![overview](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/diag_overview.png)
 
 <a name='diag_segmentation'/>
+
 ### Segmentation ###
 
 ![segmentation](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/diag_segmentation.png)
 
 <a name='diag_labelling'/>
+
 ### Labelling ###
 
 ![labelling](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/diag_labelling.png)
 
 <a name='diag_classification'/>
+
 ### Classification ###
 
 ![classification](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/diag_classification.png)
