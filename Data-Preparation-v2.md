@@ -3,6 +3,7 @@
 2. [The exported data format](#data_format)
 
 <a name='etho_export'/>
+
 ### Setting up the data from Ethovision ###
 
 1. Open Ethovision and select File-->Open Workspace.
@@ -41,6 +42,7 @@
 	![data_input_7](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/data_input_7.jpg)
 
 <a name='data_format'/>
+
 ### The exported data format ###
 
 The CSV (or XLXS) data format differ between the experiments but each exported Workspace keeps the same format over all the exported files. In general each set of exported files should contain the following:
