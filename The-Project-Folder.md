@@ -17,11 +17,13 @@ Each project expands inside the specific folder specified when it was created. I
 **[[project_name].cfg:](#file_pname)** the CFG-file is used to load this project.
 
 <a name='file_pname'/>
+
 ### File: project_name ###
 
 The CONFIG-file (.cfg) is used when the user wish to load a previous project. It is asked when the button **``Load Project``** is pressed from the main menu.
 
 <a name='folder_settings'/>
+
 ### Folder: settings ###
 
 The settings folder is populated when the user presses the button **``Finalize & Proceed``** of the New Project window. It contains 4 MAT-files:
@@ -37,11 +39,13 @@ The settings folder is populated when the user presses the button **``Finalize &
 - **tags.txt:** holds information about the specified strategies of this project (abbreviation, name, id for distinguish each strategy and color, linestyle for plotting it).
 
 <a name='folder_segmentation'/>
+
 ### Folder: segmentation ###
 
 The segmentation folder is populated when the user presses the button **``Segmentation``** of the main menu. It contains only MAT-files (.mat) and their number depends on the number of different segmentations. Each file has a different name specified by the segmentation settings: `segmentation _ configs _ [number of segments] _ [segments length] _ [segments overlap].mat`.
 
 <a name='folder_labels'/>
+
 ### Folder: labels ###
 
 The labels folder is populated when the user presses the button **``Save``** of the Browse Trajectories window. It contains equal amount of MAT-files (.mat) and CSV-files (.csv) and their number depends on the number of different labelling that was performed. Each duo of MAT-file and CSV-file has a different name specified by the segmentation settings and the number of labels given for that segmentation: `labels _ [number of labels] _ [segments length] _ [segments overlap] [optional: -user note].mat`.
@@ -49,11 +53,13 @@ The labels folder is populated when the user presses the button **``Save``** of 
 Other subfolders may also exist here (`labels _ [number of labels] _ [segments length] _ [segments overlap] _ check`). These subfolders are containing MAT-files (.mat) and are produced by clicking the button [Labelling Quality](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Labelling#label_4). These MAT-files (.mat) will be able to re-generate the figures of [Labelling Quality](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Labelling#label_4) more quickly the next time that this button is pressed.
 
 <a name='folder_classification'/>
+
 ### Folder: classification ###
 
 The classification folder contains subfolder which host a number of MAT-files (.mat) depending on the classification setting used to generate the classifiers. It is populated by either pressing the button **``Default``** of the main menu or the button **``Generate Classifiers``** of the Classification (Advanced) window. Each subfolder has a different name specified by the number of labels given, and the segmentation settings: `class _ [number of labels] _ [number of segments] _ [segments length] _ [segments overlap] [optional: -user note]`. Each classifier, MAT-file (.mat), has again a distinctive name: `classification _ configs _ [number of segments] _ [number of labels] _ [default number of clusters].mat`
 
 <a name='folder_Mclassification'/>
+
 ### Folder: Mclassification ###
 
 The classification folder contains subfolder which host an equal number of MAT-files (.mat) and TEXT-files (.txt) depending on the classification setting used to generate the final classification (merged results of the different classifiers). It is populated by either pressing the button **``Default``** of the main menu or the button **``Merge``** of the Classification (Advanced) window. Each subfolder has a distinctive name: `class _ [number of labels] _ [number of segments] _ [segments length] _ [segments overlap] _ [number of classifiers used] _ [number of iterations] _ [merging rule] [optional: -user note].mat`.
@@ -93,6 +99,7 @@ The format of the TEXT-files (.txt) as well as the format of the CSV-File (.csv)
  - Count: Number of times that this segment was unable to be assigned to a specific strategy.
 
 <a name='folder_results'/>
+
 ### Folder: results ###
 
 see [Results](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Results).
