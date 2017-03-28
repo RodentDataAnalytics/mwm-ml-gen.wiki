@@ -9,7 +9,9 @@ This section provides an overview of the **mwm-ml-gen** functionalities. For in-
 6. [Results](#RESULTS)
 
 <a name='GUI'/>
+
 ### Main Menu ###
+
 ![main gui](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/demo_main.jpg)
 
 The main menu contains all the necessary tools for completing a behavioural analysis of a Morris Water Maze experimentation. The different steps of the analysis are arranged into distinctive panels starting from starting a new project or loading an existing one to generating various results.
