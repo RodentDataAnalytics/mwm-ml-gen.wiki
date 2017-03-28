@@ -5,7 +5,9 @@ This section provides an overview of the **mwm-ml-gen** functionalities. For in-
 2. [The Browse Trajectories GUI](#BROWSE)
 
 <a name='GUI'/>
+
 ### The Main Graphical User Interface (GUI) ###
+
 ![GUI](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/gui.jpg)
 
 **Run with MATLAB:**
@@ -43,7 +45,9 @@ Following the segmentation panel the labelling & classification panel requires a
 The results panel contains buttons which present the results and generate figures similar to the ones shown in the [publication](http://www.nature.com/articles/srep14562).
 
 <a name='BROWSE'/>
+
 ### The Browse Trajectories GUI ###
+
 ![BROWSE](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/browse_trajectories.jpg)
 
 This GUI is used as a tool to help the user to provide labels for the trajectories segments. 
