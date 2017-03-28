@@ -2,7 +2,9 @@
 1. [Options > Figure Configurations](#opt_1)
 
 <a name='opt_1'/>
+
 ### Figure Configurations ###
+
 Options about the generated figures properties and exporting. 
 
 ![figure configurations](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/options_figure_configurations.jpg)
