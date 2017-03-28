@@ -7,6 +7,7 @@ The classification process requires a default segmentation and a defaults labels
 4. [Similarity Check](#class_4)
 
 <a name='class_1'/>
+
 ### Classification Overview ###
 
 The classification process described in the publication of [Gehring, Tiago V., et al.](http://www.nature.com/articles/srep14562) was based on finding an 'optimal' classifier which would successfully classify the segments. A 10-fold cross validation was used on different classifiers with different number of clusters which were tasked to classify the segments and the classification performance was assessed by taking into account three variables: the classification error, the percentage of the trajectories that was classified (coverage) and the percentage of undefined segments. The importance of the last variable was minor, because in case of high coverage and low error the undefined segments were not taking into account. 
@@ -14,6 +15,7 @@ The classification process described in the publication of [Gehring, Tiago V., e
 The new classification is based on the automatic generation of various classifiers without assessing their quality. Afterwards for each segment a simple majority rule is performed in order to determine in which strategy it belong to. In this way the parameter of defining a number of clusters is dropped and the classification procedure becomes simpler. Moreover, the results are more robust since by using the previous method in many cases different 'good' classifiers may yield different results.
 
 <a name='class_2'/>
+
 ### The Classification Panel ###
 
 ![classification overview](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/classification_1.jpg)
@@ -25,6 +27,7 @@ The new classification is based on the automatic generation of various classifie
  - **``Similarity Check``** Similarity check shows the similarity between two classifiers or classifications by showing the number of segments for each strategy for both of them. For more information refer to [Similarity Check](#class_4)
 
 <a name='class_3'/>
+
 ### Advanced Classification ###
 
 The advanced classification brings forth another window which is split into two parts.
@@ -56,6 +59,7 @@ As an advanced merging technique there is also the ability to select multiple cl
 When the classification is finished the user can close this window and return to the main menu.
 
 <a name='class_4'/>
+
 ### Similarity Check ###
 
 Similarity check can be useful for the measuring of the classification results from two different classifiers pools. There is the option of performing similarity between 'files' which applies to two classifiers or two merged classifiers (the product of performing majority voting) or 'folders' which applies to two classifiers pools or two merged classifiers pools (the product of performing majority voting more than one times).
