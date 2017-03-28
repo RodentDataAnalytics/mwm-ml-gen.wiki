@@ -6,12 +6,15 @@ The Labelling process requires a segmentation object created by the [Segmentatio
 3. [Finding an ideal Number of Clusters](#label_3)
 
 <a name='label_1'/>
+
 ### Labelling Overview ###
+
 As described in the [publication](http://www.nature.com/articles/srep14562), the segmentation process generates a large number of segments to be classified, labelling all of them manually becomes intractable. For this reason, in order to classify all the segments, a semi-supervised clustering algorithm is used which requires only a small number of manually labelled segments.
 
 The manual labelling is achieved by using a [Browse Trajectories GUI](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Browse-Trajectories-GUI) which provides a clear visualization of both the trajectories and the segments.
 
 <a name='label_2'/>
+
 ### The Classification Panel ###
 
 - **Browse Trajectories (Button):** Opens the [Browse Trajectories GUI](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Browse-Trajectories-GUI) for labelling the segments.
@@ -26,6 +29,7 @@ The manual labelling is achieved by using a [Browse Trajectories GUI](https://gi
  ![segmentation](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/gui_6.jpg)
 
 <a name='label_3'/>
+
 ### Finding an ideal Number of Clusters ###
 
 The main purpose of this GUI is to run the clustering process a couple of times with different number of clusters and propose an ideal number of clusters for the classification process. The amount of times that the clustering process will run is defined by the **Min number of Clusters**, **Max number of Clusters** and **Step**. These three parameters are translated as: _Run the clustering process for **Min number of Clusters** and repeat by increasing the number of clusters by **Step** until you reach **Max number of Clusters**_. The user should note that the **Step** can be increased/decreased by 5 and the **Min number of Clusters** and **Max number of Clusters** can be increased/decreased by **Step**. Also the minimum number of clusters cannot surpass the maximum number of clusters.
