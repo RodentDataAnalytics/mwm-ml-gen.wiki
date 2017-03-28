@@ -11,16 +11,21 @@ With the visualization of each segment the user is given the ability to provide 
 4. [Common Issues with the Plot Area](#browse_4)
 
 <a name='browse_1'/>
+
 ### Getting Started ###
+
 In order to start using the GUI a [Segmentation Configuration object](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Segmentation) must be loaded. To load one click on the button *Select Configuration File* and navigate to the location where the Segmentation Configuration object is saved and select it.
 
 When the object is loaded then the user will be able to use the rest of the features of the GUI.
 
  <a name='browse_start'/>
+
  ![gui activation](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/browse_1.jpg)
 
 <a name='browse_2'/>
+
 ### GUI Overview ###
+
 The GUI can be split into four main parts:
 
  **1. Plot Area:** Inside this area the arena and the animal trajectories or segments will be plotted. Specifically for the trajectories/segments, the filled bullet point indicates the started position and the white bullet point the ended position of the animal.
@@ -63,18 +68,23 @@ Specifically for each segment the following information are available:
 **4. Trajectory/Segment Selection and Labelling:** This panel is used for the selection of the segments of each trajectory and their labelling. For more information about the labelling process refer to the following session.
 
  <a name='browse_overview'/>
+
  ![overview](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/browse_2.jpg)
 
 <a name='browse_3'/>
+
 ### Labelling the Segments ###
+
 To label a segment first select it from the Trajectory/Segments list and then select a label from the dropdown menu. Afterwards click on the **+** button. The label should then appear on the labels field. Multiple labels can be applied for a segment. To remove a label from the segment, select it from the dropdown menu and click the **-** button.
 
  <a name='browse_labelling'/>
+
  ![labelling](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/browse_3.jpg)
 
 The labelled segments can be saved to a CSV file to be used later for the classification process. To save the labelled segments click on the *Save* button, a CSV file will be created in the selected folder. This CSV file will consists of a column indicating the segments #id following by columns containing the labels of the segments.
 
  <a name='browse_labels_file'/>
+
  ![labels file](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/browse_4.jpg)
 
 To load a previously saved labels CSV file click on the load button and navigate to the folder where this file is located.
@@ -82,10 +92,13 @@ To load a previously saved labels CSV file click on the load button and navigate
 *Note: Refer to [List of Labels](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/List-of-Labels) for the complete list of features along with their abbreviations.*
 
 <a name='browse_4'/>
+
 ### Common Issues with the Plot Area ###
+
 In some cases the Plot Area fail to visualize the arena and the trajectories correctly and this either because the [Experiment Properties](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Data-Input#panel_3) values were wrong or the trajectory data were uncalibrated. The picture below illustrates (from left to right) a case were the Experimental Properties were wrong, a case were the trajectory data were uncalibrated and a case were the Experimental Properties were correct and the trajectory data calibrated.
 
  <a name='visualization_error'/>
+
  ![labels file](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/visualization_error.jpg)
 
  - **Error because of the Experimental Properties:** The user needs to make sure that the centre of the arena and the centre of the platform coordinates are provided correctly and that the platform is located on the correct location (refer to [Data Input](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Data-Input)).
