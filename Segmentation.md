@@ -5,12 +5,15 @@ After a project has been created or loaded the user is able to proceed to the Se
 2. [The Segmentation Panel](#seg_2)
 
 <a name='seg_1'/>
+
 ### Segmentation Overview ###
+
 As described in the publication of [Gehring, Tiago V., et al.](http://www.nature.com/articles/srep14562), compared to previous approaches that attempted to categorize the behaviour of animals by using the whole swimming paths, this approach first splits the animal trajectory inside the Morris Water Maze into segments and then tries to classify each one of them. In that way the difficulty of classifying long animal trajectories exhibiting many different kinds of behaviour into one strategy is overcome.
 
 The segmentation process works as follows: each trajectory is divided into *N* segments of length *d*. Each segment overlaps with previous segments (by an *h* percentage) to reduce the classification variance due to unfavourable segmentations.
 
 <a name='seg_2'/>
+
 ### The Segmentation Panel ###
 
 ![segmentation](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/segmentation_1.jpg)
