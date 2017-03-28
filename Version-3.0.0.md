@@ -1,18 +1,18 @@
 ## Synopsis ##
 
-###Major Changes###
+### Major Changes ###
 
 - Redesigned software and code.
 - Updated classification procedure.
 - New graphical user interface which includes an updated way of parsing info from exported Ethovision files.
 - Both Windows and MAC installer.
 
-###Minor Changes###
+### Minor Changes ###
 
 - Trajectory track: full file name is used as the track
 - All the generated CSV files have headers
 
-###Bugs and issues fixed###
+### Bugs and issues fixed ###
 
 * The software generates a number of files during execution. These files are organized into folders into the output folder the user has specified ([issue](https://github.com/RodentDataAnalytics/mwm-ml-gen/issues/55)).
 * Updated classification procedure  ([issue](https://github.com/RodentDataAnalytics/mwm-ml-gen/issues/54)).
