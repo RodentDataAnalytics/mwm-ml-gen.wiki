@@ -7,6 +7,7 @@ This section will describe in depth how to fill the required fields of the main 
 4. [Save and Load Settings](#buttons_1)
 
 <a name='panel_1'/>
+
 ### Paths & Files Format ###
 
  - **Trajectory Raw Data:** This field requires a valid path in which your exported data from Ethovision are located. Please note that the folder structure should look like the one shown in the [picture](#settings_1).
@@ -21,6 +22,7 @@ This section will describe in depth how to fill the required fields of the main 
  ![data_input_1](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/gui_1.jpg)
 
 <a name='panel_2'/>
+
 ### Experiment Settings ###
 
  - **Sessions:** A session specifies a complete experimental process composed of days and trials. Each session needs to have unique animal ids but same animal ids can exist in multiple session (in this case the repeated ids will be assigned with another unique ids). Moreover, in order to use multiple sessions then all of them must have the same number of days and trials/day, the same [experiment properties](#panel_3) and the same [file format](#panel_1). The number of sessions is indicated by the number of folders which contain the exported files from Ethovision.
@@ -35,6 +37,7 @@ This section will describe in depth how to fill the required fields of the main 
  ![data_input_2](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/gui_2.jpg)
 
 <a name='panel_3'/>
+
 ### Experiment Properties ###
 
  - **Trial Timeout:** Specifies the time that the animal has in order to find the platform. Must be provided in seconds.
@@ -60,6 +63,7 @@ This section will describe in depth how to fill the required fields of the main 
  ![data_input_3](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/gui_3.jpg)
 
 <a name='buttons_1'/>
+
 ### Save and Load Settings ###
 
 The [Paths & Files Format](#panel_1), [Experiment Settings](#panel_2) and [Experiment Properties](#panel_3) can be saved and loaded to and from a MAT file.
