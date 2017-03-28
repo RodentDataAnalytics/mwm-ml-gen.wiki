@@ -6,12 +6,15 @@ After filling the [data input](#https://github.com/RodentDataAnalytics/mwm-ml-ge
 3. [Assigning Animals to Groups](#seg_3)
 
 <a name='seg_1'/>
+
 ### Segmentation Overview ###
+
 As described in the [publication](http://www.nature.com/articles/srep14562), compared to previous approaches that attempted to categorise the behaviour of animals by using the whole swimming paths, this approach first splits the animal trajectory inside the Morris Water Maze into segments and then tries to classify each one of them. In that way the difficulty of classifying long animal trajectories exhibiting many different kinds of behaviour is overcome.
 
 The segmentation process works as follows: each trajectory is divided into *N* segments of length *d*. Each segment overlaps with previous segments (by an *h* percentage) to reduce the classification variance due to unfavourable segmentations.
 
 <a name='seg_2'/>
+
 ### The Segmentation Panel ###
 
  - **Segmentation Length:** Specifies the length *d* of the segments (small variations may apply due to the the discrete nature and spacing of available data points).
@@ -30,6 +33,7 @@ The segmentation process works as follows: each trajectory is divided into *N* s
  ![segmentation](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/gui_5.jpg)
 
 <a name='seg_3'/>
+
 ### Assigning Animals to Groups ###
 
 Upon pressing the 'Segmentation' button the following dialogue box pops-up:
@@ -50,6 +54,7 @@ Upon pressing the 'Segmentation' button the following dialogue box pops-up:
 - **Save:** The 'Save' button creates a CSV file containing all the animal IDs and the groups they are assigned to. An example of such a file is shown in the picture below:
 
  <a name='animal_groups_2'/>
+
  ![animal groups GUI](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/groups_format_1.jpg)
 
 - **Load:** The 'Load' button loads a CSV file containing animal groups. The Table is updated accordingly.
@@ -58,6 +63,7 @@ Upon pressing the 'Segmentation' button the following dialogue box pops-up:
 - **OK:** All animals are assigned to the groups as shown on the Table. Animals that are not assigned to any group (Group_# is empty), then the following dialogue box pops-up:
 
  <a name='animal_groups_3'/>
+
  ![ungrouped animals](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/animal_groups_3.jpg)
 
 - **No:** The user is returned to the previous GUI.
