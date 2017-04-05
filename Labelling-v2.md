@@ -20,12 +20,15 @@ The manual labelling is achieved by using a [Browse Trajectories GUI](https://gi
 - **Browse Trajectories (Button):** Opens the [Browse Trajectories GUI](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Browse-Trajectories-GUI) for labelling the segments.
 
 <a name='lab_data_path'>
+
 - **Labelling Data Path** Specifies the path of the labelling data CSV file created by using the [Browse Trajectories GUI](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Browse-Trajectories-GUI). The path needs to be provided manually by the user and it is a requirement in order to run the Num of Clusters functionality (see below) as well as the [Classification process](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Classification).
 
 <a name='num_clusters_button'>
+
 - **Num of Clusters (Button):** Due to the fact that the program uses a clustering algorithm for the classification process, an ideal number of clusters needs to be defined. In order for such a number to be found the user is provided with a GUI which can be used to indicate the impact of the number of clusters on the clustering performance. This GUI becomes available with the press of this button. For more information about how to use this GUI refer to the section below.
 
  <a name='labelling_pic'/>
+
  ![segmentation](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/gui_6.jpg)
 
 <a name='label_3'/>
