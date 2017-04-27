@@ -12,13 +12,13 @@
 
 <a name='diag_input'/>
 
-### Input###
+### Input ###
 
 ![input](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/diagram_2.jpg)
 
 <a name='diag_segmentation'/>
 
-### Segmentation###
+### Segmentation ###
 
 ![segmentation](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/diagram_3.jpg)
 
