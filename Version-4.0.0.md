@@ -23,7 +23,7 @@ A number of new functionalities are available:
 
 * New more robust classification methodology ([issue](https://github.com/RodentDataAnalytics/mwm-ml-gen/issues/61)).
 
-### 3rd Party Code ###
+### 3rd party code ###
 
 - [detect_UTF_encoding.m](https://uk.mathworks.com/matlabcentral/answers/uploaded_files/45445/detect_UTF_encoding.m) written by [Walter Roberson](https://uk.mathworks.com/matlabcentral/profile/authors/434782-walter-roberson) is being used to read UTF16LE txt files. Original code has minor modifications.
 
