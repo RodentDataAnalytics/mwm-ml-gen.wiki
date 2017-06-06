@@ -23,6 +23,7 @@
 
 **Version History**
 
+* [4.0.0](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Version-4.0.0)
 * [3.1.0](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Version-3.1.0)
 * [3.0.0](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Version-3.0.0)
 * [2.0.0](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Version-2.0.0)
