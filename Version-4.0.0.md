@@ -27,6 +27,6 @@ A number of new functionalities are available:
 
 - [detect_UTF_encoding.m](https://uk.mathworks.com/matlabcentral/answers/uploaded_files/45445/detect_UTF_encoding.m) written by [Walter Roberson](https://uk.mathworks.com/matlabcentral/profile/authors/434782-walter-roberson) is being used to read UTF16LE txt files. Original code has minor modifications.
 
-- [This code chunk](https://uk.mathworks.com/help/matlab/matlab_external/read-special-system-folder-path.html) is being used to get special folder paths in Windows OS.
+- [This code chunk](https://uk.mathworks.com/help/matlab/matlab_external/read-special-system-folder-path.html) is being used to get special folder paths in Windows OS (for MAC OS java.lang.System.getProperty is being used).
 
 - [WekaUT](http://www.cs.utexas.edu/users/ml/risc/code/) - WekaUT contains a modified version of Weka. Some of the modifications include classes to handle semi-supervised clustering of text data.
