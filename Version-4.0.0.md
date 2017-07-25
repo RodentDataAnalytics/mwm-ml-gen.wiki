@@ -21,7 +21,7 @@ A number of new functionalities are available:
 
 ### Bugs and issues fixed ###
 
-* New more robust classification methodology ([issue](https://github.com/RodentDataAnalytics/mwm-ml-gen/issues/61)).
+* New more robust classification methodology (see [issue](https://github.com/RodentDataAnalytics/mwm-ml-gen/issues/61)).
 
 ### 3rd party code ###
 
