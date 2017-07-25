@@ -38,7 +38,6 @@
 * [The Labelling process](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Labelling-v3)
 * [The Classification process](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Classification-v3)
 * [Results](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Results-v3)
-* [Walkthrough](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Demonstration-v3)
 * [Extras](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Figure-Configurations-v3)
 
 **How to Use (version 1 and 2)**
