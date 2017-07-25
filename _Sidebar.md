@@ -29,7 +29,19 @@
 * [2.0.0](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Version-2.0.0)
 * [1.1.0](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Version-1.1.0)
 
-**How to Use (up to version 2.0.0)**
+**How to Use (version 3)**
+
+* [Getting started](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Getting-Started-v3)
+* [Data preparation](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Data-Preparation-v3)
+* [Starting a new project](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Starting-a-new-project-v3)
+* [The Segmentation process](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Segmentation-v3)
+* [The Labelling process](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Labelling-v3)
+* [The Classification process](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Classification-v3)
+* [Results](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Results-v3)
+* [Walkthrough](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Demonstration-v3)
+* [Extras](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Figure-Configurations-v3)
+
+**How to Use (version 1 and 2)**
 
 * [Getting Started](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Getting-Started-v2)
 * [Data Preparation](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Data-Preparation-v2)
