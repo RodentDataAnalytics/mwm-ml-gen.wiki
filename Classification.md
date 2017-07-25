@@ -23,7 +23,9 @@ Only strong classifiers are considered throughout the classification and their g
 
  - **``Default``** If a segmentation and its labels are selected, the default classification automatically run the ``Labelling Quality`` process for number of clusters from the number of different labels the user has provided increment by 2 up to 100 in order to detect and generate strong classifiers. Only classifiers with validation error lower than 25% are generated and are used in order to form an ensemble. Inside the ensemble a simple majority voting takes place meaning that for each segment votes are collected regarding in which class this segment belongs to and the strategy with the most votes wins; in case of equality the segment is marked as unclassified.
 
- - **``Advanced``** The advanced classification allows the user to generate his own specific classifiers, merge a portion of them or create multiple ensembles and also offers the ability of customising the majority voting by specifying a specific threshold. For more information refer to [Advanced Classification](#class_3)
+ - **``Advanced``** The advanced classification allows the user to generate his own specific classifiers, merge a portion of them or create multiple ensembles and also offers the ability of customising the majority voting by specifying a specific threshold. For more information refer to [Advanced Classification](#class_3).
+
+ - **``Default Classification:``** will list all the different classifications of this project. In case a classification is not shown press the Refresh button. The selected classification will be used for the results generation and its name specifies the number of entered labels and the segmentation configuration, in case of the standalone classifiers, followed by a number of created ensembles (default is 1) and an indication of the majority voting threshold if specified (default is mr0 meaning no threshold). Example: class_1261_10388_250_07_65_1_mr0 means classification using 1261 labels on the segmentation consisted of 10388 segments with segment length of 250cm and overlap 70%; 65 classifiers were merged to form 1 ensemble and no threshold was used during majority voting.
 
 <a name='class_3'/>
 
@@ -31,38 +33,27 @@ Only strong classifiers are considered throughout the classification and their g
 
 The advanced classification brings forth another window which is split into two parts.
 
-The classifiers panel is used to specify for which segmentation and its labels which and how many classifiers will be created.
-
+The classifiers panel is used to specify which classification tunings (numbers of clusters Ks) will be used on the specified segmentation using the selected labels.
 ![generate classifiers](https://github.com/avouros/Wiki-Material/blob/master/roda/v4/classification_2.jpg)
 
 - **Segmentation and Labels:** One segmentation and its equivalent labels needs to be chosen from the two dropboxes.
 
-- **Cluster:** Each classifier is described by its number of clusters. The user has the ability to define specific numbers of clusters and for each one a classifier will be created. If two numbers are separated by ' : ', for example 15:17 then 3 classifiers will be created with number of clusters 15, 16, 17. Leaving this field empty will result in the generation of 30 random classifiers.
+- **Cluster:** Each classifier is described by its number of clusters. The user has the ability to define specific numbers of clusters and for each one a classifier will be created. If two numbers are separated by ' : ', for example 15:17 then 3 classifiers will be created with number of clusters 15, 16, 17.
 
 - **``Generate Classifiers``** Pressing this button will result in the generation of classifiers depending on the options specified.
 
-The merging panel is used to set up the merging procedure. Having generating the classifiers the box on the left side of the window will list the available classifiers pools (each segmentation has its own classifiers).
+The merging panel is used to set up the ensemble procedure. Having generating the classifiers the box on the left side of the window will list the available classifiers pools (each segmentation has its own classifiers).
 
 ![merge classifiers](https://github.com/avouros/Wiki-Material/blob/master/roda/v4/classification_3.jpg)
 
-- **Classifiers per group:** Specifies how many classifiers will be used from the pool for the final classification of the segments.
+- **Classifiers per group:** Specifies how many classifiers will be used from the pool for the final classification of the segments. In case more classifiers than the ones available are specified an error message will pop-up; in case more classifiers are specified then they will be picked at random from the pool.
 
-- **Iterations:** The classifiers used are selected randomly thus the final classification process can run multiple times and each time different sample of classifiers will be selected from the selected pool. The number of times for the final classification process to run is defined in this field.
+- **Iterations:** Specifies how many ensembles will be created. Since the classifiers are selected at random in the case that a small sample of them has been specified each ensemble is going to be different.
 
-- **Merging Rule:** Currently only one rule is available, the majority voting. By pressing the button **``Rule Options``** the user can set a threshold for the winning strategy. For example if the strategy Thigmotaxis for a specific segment has 4 votes out of 10 and the Incursion strategy 5 out of 10 the Incursion wins but with a threshold of 80 (meaning 80%) there is no winning strategy thus this segment is marked as undefined. In case of draw then the segment is again marked as undefined.
+- **Merging Rule:** Currently only one rule is available, the majority voting. By pressing the button **``Rule Options``** the user can set a threshold for the winning strategy. For example if the strategy Thigmotaxis for a specific segment has 4 votes out of 10 and the Incursion strategy 5 out of 10 the Incursion wins but with a threshold of 80 (meaning 80%) there is no winning strategy thus this segment is marked as unclassified. In case of draw then the segment is again marked as unclassified. The rule options are rest to their defaults if another pool is selected.
+
+- **Specified:** Lists all the different classifiers of the pool and only the selected ones are taking part in the ensemble(s) formation(s). In case specific classifiers are selected this button will turn red.
 
 **``Merge``** Pressing this button executes the merging procedure with the defined settings.  
 
-As an advanced merging technique there is also the ability to select multiple classifiers pools from the list. In this case equal number of classifiers will be taken from each pool and the majority rule will be applied only to the matched segments (since each classifier pool applies to a different segmentation given that both segmentations have the same length but different overlap some segments will be the same in both segmentations).
-
-When the classification is finished the user can close this window and return to the main menu.
-
-<a name='class_4'/>
-
-### Similarity Check ###
-
-Similarity check can be useful for the measuring of the classification results from two different classifiers pools. There is the option of performing similarity between 'files' which applies to two classifiers or two merged classifiers (the product of performing majority voting) or 'folders' which applies to two classifiers pools or two merged classifiers pools (the product of performing majority voting more than one times).
-
-![similarity check](https://github.com/avouros/Wiki-Material/blob/master/roda/v4/classification_4.jpg)
-
-Upon pressing **``Refresh``** button the For each classifier or classification the table will show how many segments for each strategy have been detected and their difference. In case of huge difference between two merged classifications, the inability of a specific classifiers pool to distinguish between certain classes (usually because not enough labels have been provided) may be detected, which in turn may cause errors on the consistency of the results.
+The **``Refresh``** button refreshes the classifiers pool list in case some pools are not appearing. When the classification is finished the user can close this window and return to the main menu.
