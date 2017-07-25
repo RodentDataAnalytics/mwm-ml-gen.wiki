@@ -129,12 +129,17 @@ In case two animal groups are specified with uneven number of animals then some 
 
  1. When the dataset contains more than one animal groups, for some results a pop-up window will appear asking for which animal group(s) the analysis should perform. The user can select one or two groups (in case of two groups the [Friedman test](#EQUALIZE) is also performed) or choose to merge groups together by using colon (:). For example 1:2 will result on merging the animal groups 1 and 2 together while 1:2,3:4 will result on merging the animal groups 1 and 2 and compare them with the merging groups 3 and 4.  
 
-![agreement  matrix](https://github.com/avouros/Wiki-Material/blob/master/roda/v4/results_extra1.jpg)
+![select groups](https://github.com/avouros/Wiki-Material/blob/master/roda/v4/results_extra1.jpg)
 
  2. In case the selected classification contains multiple classifiers or ensembles a pop-up window will appear asking if for each classifier/ensemble figures should be generated. In this occasion the interest is on the results inside the summary folder and generating all the results for each classifier/ensemble takes more time.
 
-![agreement  matrix](https://github.com/avouros/Wiki-Material/blob/master/roda/v4/results_extra2.jpg)
+![detailed results](https://github.com/avouros/Wiki-Material/blob/master/roda/v4/results_extra2.jpg)
 
  3. Small swimming paths with no segments are automatically assigned to the class Direct Finding. A pop-up window will appear asking if these should be assigned to other classes. If yes then the [Browse Trajectories](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Labelling) GUI will appear. This GUI will now have limited functionalities: only the unsegmented trajectories can be visualised and only one label can be placed on each one of them; the other functionalities are disabled. Note: this extra labelling will be temporally only for the generation of the results in case the results needs to be re-generated it needs to be redone.
 
-![agreement  matrix](https://github.com/avouros/Wiki-Material/blob/master/roda/v4/results_extra3.jpg)
+![extra segments](https://github.com/avouros/Wiki-Material/blob/master/roda/v4/results_extra3.jpg)
+
+ 4. For the [Class Statistics](#STATISTICS) a pop-up windows will appear asking if the results should be generated before or after the [smoothing function](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Configurations#adv_1) has been applied. In summary, since the classification has been performed on overlapping segments of the animals' swimming paths we need to map them back to the whole trajectories and computed the evolution of the strategies; this is done by a smoothing function which depends on the arena dimensions. If the statistics are generated based on the final mapped-to-the- trajectories segments then the folder holding these results will have the note '_smooth' on its name.
+
+![statistics smooth](https://github.com/avouros/Wiki-Material/blob/master/roda/v4/results_extra4.jpg)
+
