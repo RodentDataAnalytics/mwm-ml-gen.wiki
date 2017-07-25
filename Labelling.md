@@ -16,7 +16,7 @@ As described in the publication of [Gehring, Tiago V., et al.](http://www.nature
 
 ### The Labelling Panel ###
 
-![labelling overview](https://github.com/avouros/Wiki-Material/blob/master/roda/v4/labelling_1.jpg)
+![labelling overview](https://github.com/avouros/Wiki-Material/blob/master/roda/v4 /labelling_1.jpg)
 
 - **``Browse Trajectories``** Opens a new window in which the user can visualize the segments in order to label them (for more information refer to [Browse Trajectories](#label_3)).
 
@@ -32,11 +32,11 @@ To activate Browse Trajectories first a segmentation needs to be loaded by press
 
 <a name='activate_1'/>
 
-![browse deactivated](https://github.com/avouros/Wiki-Material/blob/master/roda/v4/labelling_01.jpg)
+![browse deactivated](https://github.com/avouros/Wiki-Material/blob/master/roda/v4 /labelling_01.jpg)
 
 When the segmentation file loads the window will fill with various information and the labelling procedure can start.
 
-![browse activated](https://github.com/avouros/Wiki-Material/blob/master/roda/v4/labelling_02.jpg)
+![browse activated](https://github.com/avouros/Wiki-Material/blob/master/roda/v4 /labelling_02.jpg)
 
 1. **Plotter:** The plotter visualizes the whole trajectories or their segments. The buttons **``<=``** and **``=>``** can be used to move to the next or the previous trajectory, alternatively the trajectory ID number can be specified in the field and, if the ID is valid the specified trajectory will appear, by pressing the **``OK``** button. The red • specifies the starting point of the trajectory while the red ○ the ending point.
 
@@ -46,7 +46,7 @@ When the segmentation file loads the window will fill with various information a
 
 When enough segments are labelled the labels can be saved by pressing the **``save``** button. Upon pressing this button an input dialog box will appear asking if the user wants to place a note on the name of the generating labelling files (allowed characters are 0-9, A-Z, a-z, while spaces and special characters will be ignored). The labels are saved inside the 'labels' folder of the project. The **``load``** button can be used to load previous labels but any existing labels will be lost.
 
-![browse activated](https://github.com/avouros/Wiki-Material/blob/master/roda/v4/labelling_5.jpg) 
+![browse activated](https://github.com/avouros/Wiki-Material/blob/master/roda/v4 /labelling_5.jpg) 
 
 <a name='label_4'/>
 
@@ -58,7 +58,7 @@ In the publication of [Gehring, Tiago V., et al.](http://www.nature.com/articles
 2. **Undefined Segments (%):** The percentage of segments belonging to clusters that could not be mapped to a single class.
 3. **Trajectory Coverage(%):** The percentage of the full swimming paths that are covered by at least one segment of a known class.
 
-![quality metrics](https://github.com/avouros/Wiki-Material/blob/master/roda/v4/labelling_quality_2.jpg)
+![quality metrics](https://github.com/avouros/Wiki-Material/blob/master/roda/v4 /labelling_quality_2.jpg)
 
 Afterwards the number of clusters was chosen based on the classification with the lowest error and undefined segments and the maximum coverage. 
 
