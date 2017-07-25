@@ -12,7 +12,7 @@
 * [The Classification process](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Classification)
 * [Results](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Results)
 * [Walkthrough](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Demonstration)
-* [Extras](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Figure-Configurations)
+* [Extras](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Configurations)
 
 **Appendix**
 
