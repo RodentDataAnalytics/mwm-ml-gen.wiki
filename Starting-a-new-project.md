@@ -83,7 +83,7 @@ In the properties panel the arena specifications needs to be defined along with 
 
  - **Trial Timeout:** Specifies the time that the animal has in order to find the platform. Must be provided in seconds.
 
- - **Centre [X,Y]:** Specifies the location of the center of the arena. This information should be defined during the calibration procedure with Ethovision. In case it is unknown then it can be obtained from the Ethovision ['background' arena picture](#settings_extra) although in that case the exact position needs to be provided.
+ - **Centre [X,Y]:** Specifies the location of the center of the arena. This information should be defined during the calibration procedure with Ethovision. In case it is unknown then it can be obtained from the Ethovision ['background' arena picture](#settings_extra).
 
  - **Arena Radius:** Specifies the radius of the arena. Must be provided in cm.
 
