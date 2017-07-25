@@ -61,6 +61,7 @@ When the previous screen appears the table's Group column will now contains the 
 When the animal groups have been specified the two remaining fields, Days and Trials will become activated. The Days field needs to contain a number specifying for how many days the experiment was conducted while the Trials field needs to contain a sequence of comma-separated numbers specifying the trials conducted per day. For example the [picture](#settings_3) below shows that this experiment was conducted for 3 days and every day 4 trials were taking place.
 
  <a name='settings_3'/>
+
  ![settings](https://github.com/avouros/Wiki-Material/blob/master/roda/v4/newproject_13.jpg)
 
 When these two field are filled pressing the **``Refresh``** button will activate the Exclude column of the table as well as the **``Exclude group``** dropbox below the table.
