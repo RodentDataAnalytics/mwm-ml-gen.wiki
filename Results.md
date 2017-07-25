@@ -127,7 +127,7 @@ In case two animal groups are specified with uneven number of animals then some 
 
 ### Extra Options ###
 
- 1. When the dataset contains more than one animal groups, for some results a pop-up window will appear asking for which animal group(s) the analysis should perform. The user can select one or two groups (in case of two groups the [Friedman test](EQUALIZE) is also performed) or choose to merge groups together by using colon (:). For example 1:2 will result on merging the animal groups 1 and 2 together while 1:2,3:4 will result on merging the animal groups 1 and 2 and compare them with the merging groups 3 and 4.  
+ 1. When the dataset contains more than one animal groups, for some results a pop-up window will appear asking for which animal group(s) the analysis should perform. The user can select one or two groups (in case of two groups the [Friedman test](#EQUALIZE) is also performed) or choose to merge groups together by using colon (:). For example 1:2 will result on merging the animal groups 1 and 2 together while 1:2,3:4 will result on merging the animal groups 1 and 2 and compare them with the merging groups 3 and 4.  
 
 ![agreement  matrix](https://github.com/avouros/Wiki-Material/blob/master/roda/v4/results_extra1.jpg)
 
