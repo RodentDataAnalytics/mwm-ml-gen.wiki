@@ -24,7 +24,7 @@ Generates three figures showing the (a) the escape latency; (b) the average move
 
 Any result will be saved on the [results folder](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/The-Project-Folder) of the project inside a folder called `metrics`.
 
-![metrics](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/results_1.jpg)
+![metrics](https://github.com/avouros/Wiki-Material/blob/master/roda/v4/results_1.jpg)
 
 <a name='STRATEGIES'/>
 
@@ -34,7 +34,7 @@ Generates figures showing the average segment lengths for each strategy adopted 
 
 Any result will be saved on the [results folder](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/The-Project-Folder) of the project inside a folder with name `Strategies-class _ [number of labels] _ [number of segments] _ [segments length] _ [segments overlap] _ [number of classifiers used] _ [number of iterations] _ [merging rule] [optional: -user note]`. This folder will contain a number of subfolders depending on the [number of iterations] used to generate the selected default classification named after `g[animal group(s)]res_[x]` ([x] equals 1 to [number of iterations]) and one more subfolder `g[animal group(s)]res_summary`. Each of these subfolders will contain the figures exported in image files (their format specified by the main menu [options](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Figure-Configurations), the data of the figures exported in CSV-files (.csv) and a TEXT-file (.txt) containing the p-values of the Friedman test in case of two animal groups. Specifically the final 'summary' subfolder will contain the figures expressing the average of all the generated results, again exported in image files and their data saved in CSV-files (.csv), and in addition it will contain two more files: one CSV-file (.csv) containing a summary of all the p-values with an additional column having a score showing the agreement, and two figures, exported in image files, expressing the summary of all the p-values using a box plot.
 
-![strategies](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/results_2.jpg)
+![strategies](https://github.com/avouros/Wiki-Material/blob/master/roda/v4/results_2.jpg)
 
 <a name='TRANSITIONS'/>
 
@@ -44,7 +44,7 @@ Generates a figure showing the number of transitions between strategies adopted 
 
 Any result will be saved on the [results folder](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/The-Project-Folder) of the project inside a folder with name `Transitions-class _ [number of labels] _ [number of segments] _ [segments length] _ [segments overlap] _ [number of classifiers used] _ [number of iterations] _ [merging rule] [optional: -user note]`. This folder will contain a number of subfolders depending on the [number of iterations] used to generate the selected default classification named after `g[animal group(s)]res_[x]` ([x] equals 1 to [number of iterations]) and one more subfolder `g[animal group(s)]res_summary`. Each of these subfolders will contain a figure exported in image files (their format specified by the main menu [options](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Figure-Configurations), the data of the figures exported in CSV-files (.csv) and a TEXT-file (.txt) containing the p-values of the Friedman test in case of two animal groups. Specifically the final 'summary' subfolder will contain the figures expressing the average of all the generated results, again exported in image files and their data saved in CSV-files (.csv), and in addition it will contain two more files: one CSV-file (.csv) containing a summary of all the p-values with an additional column having a score showing the agreement, and two figures, exported in image files, expressing the summary of all the p-values using a box plot.
 
-![transitions](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/results_3.jpg)
+![transitions](https://github.com/avouros/Wiki-Material/blob/master/roda/v4/results_3.jpg)
 
 <a name='PROBABILITIES'/>
 
@@ -54,7 +54,7 @@ Calculates the transition probabilities of strategies adopted by the animals wit
 
 Any result will be saved on the [results folder](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/The-Project-Folder) of the project inside a folder with name `Transitions-class _ [number of labels] _ [number of segments] _ [segments length] _ [segments overlap] _ [number of classifiers used] _ [number of iterations] _ [merging rule] [optional: -user note]`. This folder will contain a number of subfolders depending on the [number of iterations] used to generate the selected default classification named after `g[animal group(s)]res_[x]` ([x] equals 1 to [number of iterations]) and one more subfolder `g[animal group(s)]res_summary`. Each of these subfolders a TEXT-file (.txt) containing the results. The final 'summary' subfolder will contain the average results exported in a CSV-file (.csv).
 
-![probabilities](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/results_4.jpg)
+![probabilities](https://github.com/avouros/Wiki-Material/blob/master/roda/v4/results_4.jpg)
 
 <a name='STATISTICS'/>
 
@@ -64,15 +64,15 @@ Calculates the number of strategies detected by each merged classifier along wit
 
 Generates two CSV-files (.csv) which holds the results, one contains numerical results and the other percentages. These files are generated inside the subfolder `statistics-class _ [number of labels] _ [number of segments] _ [segments length] _ [segments overlap] _ [number of classifiers used] _ [number of iterations] _ [merging rule] [optional: -user note]`. 
 
-![statistics](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/results_5.jpg)
+![statistics](https://github.com/avouros/Wiki-Material/blob/master/roda/v4/results_5.jpg)
 
 Moreover, it generates a series of CSV-files (.csv) which contain the agreement of each merged classifier with the other merged classifiers (results also exported in MAT-format (.mat)):
 
-![agreement](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/results_6.jpg)
+![agreement](https://github.com/avouros/Wiki-Material/blob/master/roda/v4/results_6.jpg)
 
 Finally an overall 'agreement matrix' of the classification agreement is generated and exported as an image file (multiple files may be generated each one holding a 10x10 grid of the overall matrix. In that case the 10x10 grid will move from up to down and from right to left), `agreement _matix_icon1.[specified image format]`, a CSV-file (.csv), `agreement _matrix.csv` and a MAT-file (.mat),  `agreement _matrix.mat`.
 
-![agreement  matrix](https://github.com/avouros/Wiki-Material/blob/master/roda/v3/results_7.jpg)
+![agreement  matrix](https://github.com/avouros/Wiki-Material/blob/master/roda/v4/results_7.jpg)
 
 <a name='EQUALIZE'/>
 
