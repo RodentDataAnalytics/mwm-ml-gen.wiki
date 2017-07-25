@@ -1,6 +1,6 @@
 ## What's mwm-ml-gen ##
 
-**mwm-ml-gen** (**M**orris **W**ater **M**aze - **M**achine **L**earning - **G**eneralized) is the generalised version of **mwm-ml** ([github link](https://github.com/RodentDataAnalytics/mwm-ml), [bitbucket link](https://bitbucket.org/tiagogehring/mwm_trajectories)) which is used for rodent trajectory data analysis.
+**mwm-ml-gen** (**M**orris **W**ater **M**aze - **M**achine **L**earning - **G**eneralized) which is now known as RODA is the generalised version of **mwm-ml** ([github link](https://github.com/RodentDataAnalytics/mwm-ml), [bitbucket link](https://bitbucket.org/tiagogehring/mwm_trajectories)) which is used for rodent trajectory data analysis.
 
 
 ### History of mwm-ml-gen ###
@@ -9,7 +9,7 @@
 
 Following this publication, mwm-ml-gen was created as a more 'generic' software that can accept a variety of user data and experimental setups. This software is capable of performing the analysis procedures of mwm-ml and contains almost all the functionalities of mwm-ml and much more.
 
-## What's new with mwm-ml-gen ##
+## What's new with RODA ##
 
 - Accepts exported custom CSV or XLXS or TXT files from [Noldus](http://www.noldus.com/) [Ethovision](http://www.noldus.com/animal-behavior-research/products/ethovision-xt) software and custom experimental setups.
 - Has an improved and easy to use graphical user interface for trajectory analysis, labelling and classification.
@@ -17,7 +17,7 @@ Following this publication, mwm-ml-gen was created as a more 'generic' software 
 
 ## About this wiki ##
 
-This wiki is focused only on **mwm-ml-gen**. Each major version (excluding version 1 has its own section).
+This wiki is focused only on **RODA**. Each major version (excluding version 1 has its own section).
 
 Latest software version: 3.1.0
 
