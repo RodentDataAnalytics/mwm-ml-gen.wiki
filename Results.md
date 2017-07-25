@@ -57,7 +57,7 @@ Note: In case the user does not wish to run the Friedman test but requires the c
 
  - **TargetGroup:** The new group of the animal in case animal groups has been merged prior to the results generation (refer to [Extra Options](#EXTRAS)).
 
- - **Behaviours_:** The rest of the row contains the class ID (file: ``RawData.csv``) for each one of the segments of the trajectory (refer to [List of Labels](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/List-of-Labels/) for the class IDs) or the time that the animal spent performing each strategy (file: ``RawData_time.csv``).
+ - **Behaviours_:** The rest of the row contains the class ID (file: ``RawData.csv``) for each one of the segments of the trajectory (refer to [List of Labels](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/List-of-Labels/) for the default class IDs) or the time that the animal spent performing each strategy (file: ``RawData_time.csv``).
 
     - 0 indicates that this segment wasn't classified.
 
