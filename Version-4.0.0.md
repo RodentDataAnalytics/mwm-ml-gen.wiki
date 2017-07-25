@@ -11,6 +11,7 @@ A number of new functionalities are available:
 - Ability to add custom class tags
 - Ability to load custom computed trajectory features
 - More analysis results including confidence intervals and classification statistics.
+- Raw classification results are now exported for further custom analysis (or in case the Friedman test cannot be performed).
 
 ### Minor Changes ###
 
