@@ -54,6 +54,6 @@ The merging panel is used to set up the ensemble procedure. Having generating th
 
 - **Specified:** Lists all the different classifiers of the pool and only the selected ones are taking part in the ensemble(s) formation(s). In case specific classifiers are selected this button will turn red.
 
-**``Merge``** Pressing this button executes the merging procedure with the defined settings.  
+- **Merge:** Pressing this button executes the merging procedure with the defined settings.  
 
 The **``Refresh``** button refreshes the classifiers pool list in case some pools are not appearing. When the classification is finished the user can close this window and return to the main menu.
