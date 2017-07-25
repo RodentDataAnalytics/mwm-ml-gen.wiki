@@ -40,6 +40,7 @@
 * [Results](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Results-v3)
 * [Extras](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Figure-Configurations-v3)
 * [List of Labels](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/List-of-Labels-v3)
+* [Flowcharts](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Diagrams-v3)
 * [The Project Folder](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/The-Project-Folder-v3)
 
 **How to Use (version 1 and 2)**
