@@ -92,7 +92,7 @@ In the properties panel the arena specifications needs to be defined along with 
 
   <a name='settings_extra'/>
 
- ![data input arena](https://github.com/avouros/Wiki-Material/blob/master/roda/v4/gui_9.jpg)
+ ![data input arena](https://github.com/avouros/Wiki-Material/blob/master/roda/v2/gui_9.jpg)
 
  - **Platform Radius:** Specifies the radius of the platform. Must be provided in cm.
 
