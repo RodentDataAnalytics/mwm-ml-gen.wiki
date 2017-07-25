@@ -34,6 +34,8 @@ The settings folder is populated when the user presses the button **``Finalize &
 
 - **my_trajectories.mat:** holds information about the loaded trajectories.
 
+- **my_trajectories_features.mat:** computed features for the full swimming paths.
+
 - **new_properties.mat:** holds the experiment settings and properties specified by the user.
 
 - **tags.txt:** holds information about the specified strategies of this project (abbreviation, name, id for distinguish each strategy and color, linestyle for plotting it).
