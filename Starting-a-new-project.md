@@ -100,7 +100,7 @@ In the properties panel the arena specifications needs to be defined along with 
 
  ![settings](https://github.com/avouros/Wiki-Material/blob/master/roda/v4/newproject_8.jpg)
 
-After specifying the above properties the animal trajectories can be plotted by using the plotter options on the left side of the screen. In order to plot the trajectory number needs to be specified (according to the table's enumeration) and then the **``OK``** button be pressed. The buttons **``<=``** and **``=>``** can be used to plot the previous and the next trajectory, while the buttons [**``Arena``**](#plot_options), [**``Trajectory``**](#plot_options) and [**``Both``**](#plot_options) plot either only the arena or only the trajectory or both the arena and trajectory. Always the trajectory needs to be inside the arena and in case of errors the arena properties needs to be re-specified.
+After specifying the above properties the animal trajectories can be plotted by using the plotter options on the left side of the screen. In order to plot the trajectory number needs to be specified (according to the table's enumeration) and then the **``OK``** button be pressed. The buttons **``<=``** and **``=>``** can be used to plot the previous and the next trajectory, while the buttons **``Arena``**, **``Trajectory``** and **``Both``** plot either only the arena or only the trajectory or both the arena and trajectory. Always the trajectory needs to be inside the arena and in case of errors the arena properties needs to be re-specified.
 
 <a name='plot_options'/>
 
