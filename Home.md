@@ -17,7 +17,7 @@ Following this publication, mwm-ml-gen was created as a more 'generic' software 
 
 ## About this wiki ##
 
-This wiki is focused only on **RODA**. Each major version (excluding version 1 has its own section).
+This wiki is focused only on **RODA**. Each major version (excluding version 1) has its own section.
 
 Latest software version: 3.1.0
 
