@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki)
 
-**How to Use**
+**How to Use (current version)**
 
 * [Getting started](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Getting-Started)
 * [Data preparation](https://github.com/RodentDataAnalytics/mwm-ml-gen/wiki/Data-Preparation)
