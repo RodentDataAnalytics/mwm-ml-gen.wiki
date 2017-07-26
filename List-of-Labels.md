@@ -20,6 +20,12 @@ For more information about the strategies refer to the [Gehring et al.](http://w
 
 ![list of strategies](https://github.com/avouros/Wiki-Material/blob/master/roda/v4/strategies.jpg)
 
+## Other Strategies
+
+**Direct Finding.** The animal moves straight to the arena. Unsegmented trajectories are automatically assigned to this strategy.
+
+**Approaching Target.** The animal calibrates its direction towards the platform [1].
+
 ### Citations:
 
 1. Graziano, A., Petrosini, L., & Bartoletti, A. (2003). Automatic recognition of explorative strategies in the Morris water maze. Journal of neuroscience methods, 130(1), 33-44.
