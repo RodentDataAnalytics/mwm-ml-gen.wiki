@@ -7,7 +7,7 @@
 
 **mwm-ml** was first created by Tiago V. Gehring as a custom set of software tools capable of reproducing the analysis procedure and findings of the publication of Gehring et al.: [Detailed classification of swimming paths in the Morris Water Maze: multiple strategies within one trial. Sci. Rep. 5, 14562; doi: 10.1038/srep14562 (2015)](http://www.nature.com/articles/srep14562). 
 
-Following this publication, mwm-ml-gen was created as a more 'generic' software that can accept a variety of user data and experimental setups. This software is capable of performing the analysis procedures of mwm-ml and contains almost all the functionalities of mwm-ml as well as an improved classification procedure (new manuscript under preparation).
+Following this publication, mwm-ml-gen was created as a more 'generic' software that can accept a variety of user data and experimental setups. This software is capable of performing the analysis procedures of mwm-ml and contains almost all the functionalities of mwm-ml as well as an improved classification procedure (**new manuscript under preparation**).
 
 ## What's new with RODA ##
 
