@@ -1,4 +1,4 @@
-The classification process requires a default segmentation and a defaults labels to be selected.
+The classification process requires a default segmentation and a default labelling to be selected.
 
 ### Contents ###
 1. [Classification Overview](#class_1)
