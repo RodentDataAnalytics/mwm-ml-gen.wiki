@@ -21,6 +21,6 @@ This wiki is focused only on **RODA**. Each major version (excluding version 1) 
 
 ## Current Version ##
 
-Latest software version: 4.0.2
+Latest software version: 4.0.3
 
 Latest wiki version: 4.0
