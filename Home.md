@@ -24,3 +24,5 @@ This wiki is focused only on **RODA**. Each major version (excluding version 1) 
 Latest software version: 4.0.3
 
 Latest wiki version: 4.0
+
+MATLAB R2016a was used for version 4
